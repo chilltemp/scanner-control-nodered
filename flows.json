@@ -194,7 +194,7 @@
         "id": "9cad18b6991fc1b3",
         "type": "ui-button",
         "z": "4656208e10c3fbf9",
-        "group": "a7febb7f0b4a40fd",
+        "group": "a1cff9d3d114b291",
         "name": "Test",
         "label": "Test",
         "order": 3,
@@ -373,20 +373,6 @@
         ]
     },
     {
-        "id": "bcdf4c9509981eff",
-        "type": "json",
-        "z": "4656208e10c3fbf9",
-        "name": "",
-        "property": "payload",
-        "action": "str",
-        "pretty": false,
-        "x": 590,
-        "y": 340,
-        "wires": [
-            []
-        ]
-    },
-    {
         "id": "22db1ae3f449818f",
         "type": "ui-template",
         "z": "4656208e10c3fbf9",
@@ -559,7 +545,7 @@
         "z": "4656208e10c3fbf9",
         "name": "Duplex",
         "group": "a1cff9d3d114b291",
-        "order": 3,
+        "order": 4,
         "width": 3,
         "height": null,
         "label": "",
