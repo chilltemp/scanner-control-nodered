@@ -440,14 +440,24 @@
                 "vt": "str"
             },
             {
+                "t": "eq",
+                "v": "skipBlank",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "whiteThreshold",
+                "vt": "str"
+            },
+            {
                 "t": "else"
             }
         ],
         "checkall": "true",
         "repair": false,
-        "outputs": 4,
+        "outputs": 6,
         "x": 310,
-        "y": 240,
+        "y": 300,
         "wires": [
             [
                 "56c15d5d46564d81"
@@ -457,6 +467,12 @@
             ],
             [
                 "3af106e2c088f3ce"
+            ],
+            [
+                "f4feec9f528ca4fa"
+            ],
+            [
+                "c5e8235d92371afb"
             ],
             [
                 "1e59d82eac448177"
@@ -595,7 +611,7 @@
         "fieldType": "msg",
         "format": "handlebars",
         "syntax": "mustache",
-        "template": "/home/pi/sane-scan-pdf/scan \n{{#duplex}}-d{{/duplex}} -r {{payload.dpi}} -v -m {{payload.mode}} --skip-empty-pages -o /home/pi/scans/scan-$now.pdf\n--white-threshold",
+        "template": "/home/pi/sane-scan-pdf/scan \n{{#duplex}}-d{{/duplex}} -r {{payload.dpi}} -v -m {{mode}} --skip-empty-pages -o /home/pi/scans/scan-$now.pdf\n{{#skipBlank}}--skip-empty-pages --white-threshold {{whiteThreshold}} {{/skipBlank}}",
         "output": "str",
         "x": 300,
         "y": 600,
@@ -632,10 +648,12 @@
         "colorTrack": "",
         "colorThumb": "",
         "showTextField": true,
-        "x": 520,
-        "y": 320,
+        "x": 540,
+        "y": 280,
         "wires": [
-            []
+            [
+                "1e59d82eac448177"
+            ]
         ]
     },
     {
@@ -664,10 +682,12 @@
         "offvalueType": "bool",
         "officon": "",
         "offcolor": "",
-        "x": 350,
-        "y": 320,
+        "x": 530,
+        "y": 220,
         "wires": [
-            []
+            [
+                "1e59d82eac448177"
+            ]
         ]
     }
 ]
