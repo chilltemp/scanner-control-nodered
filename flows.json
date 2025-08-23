@@ -517,21 +517,21 @@
                 "label": "300",
                 "icon": "dots-vertical",
                 "value": "300",
-                "valueType": "str",
+                "valueType": "num",
                 "color": "#009933"
             },
             {
                 "label": "600",
                 "icon": "dots-triangle",
                 "value": "600",
-                "valueType": "str",
+                "valueType": "num",
                 "color": "#ff6666"
             },
             {
                 "label": "1200",
                 "icon": "dots-grid",
                 "value": "1200",
-                "valueType": "str",
+                "valueType": "num",
                 "color": "#999999"
             }
         ],
