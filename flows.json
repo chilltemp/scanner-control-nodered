@@ -893,7 +893,7 @@
         "width": 0,
         "height": 0,
         "head": "",
-        "format": "<template>\n<pre style=\"white-space: pre-wrap; border-bottom: 1px solid gray;\">{{msg.payload}}</pre>\n\n    <!-- <img class=\"page-image\" src=\"/static/scan-0001.pdf\" /> -->\n<embed src=\"/static/{msg.payload.image}#toolbar=0&navpanes=0&scrollbar=0\" type=\"application/pdf\" width=\"300px\" height=\"400px\" />\n</template>\n\n<style>\n    .page-image {\n        max-width: 300px;\n    }\n</style>",
+        "format": "<template>\n<pre style=\"white-space: pre-wrap; border-bottom: 1px solid gray;\">{{msg.payload}}</pre>\n\n    <!-- <img class=\"page-image\" src=\"/static/scan-0001.pdf\" /> -->\n<embed src=\"/static/${msg.payload.image}#toolbar=0&navpanes=0&scrollbar=0\" type=\"application/pdf\" width=\"300px\" height=\"400px\" />\n</template>\n\n<style>\n    .page-image {\n        max-width: 300px;\n    }\n</style>",
         "storeOutMessages": true,
         "passthru": true,
         "resendOnRefresh": true,
