@@ -114,6 +114,20 @@
         "groupType": "default"
     },
     {
+        "id": "04dd406fc15e64bf",
+        "type": "ui-group",
+        "name": "Group 3",
+        "page": "03f5eaf267a5572f",
+        "width": 6,
+        "height": 1,
+        "order": 3,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
         "id": "56c15d5d46564d81",
         "type": "ui-button-group",
         "z": "4656208e10c3fbf9",
@@ -717,7 +731,7 @@
         "id": "92d0d5d5230e23fc",
         "type": "ui-template",
         "z": "2bc73d300e2bc595",
-        "group": "00c247ea95bd2f94",
+        "group": "04dd406fc15e64bf",
         "page": "",
         "ui": "",
         "name": "show command",
