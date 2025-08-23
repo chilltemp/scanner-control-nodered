@@ -919,9 +919,21 @@
         "y": 540,
         "wires": [
             [
-                "dbcc45d2c875a6dc"
+                "dbcc45d2c875a6dc",
+                "679bdae193a09e84"
             ]
         ]
+    },
+    {
+        "id": "679bdae193a09e84",
+        "type": "http response",
+        "z": "2bc73d300e2bc595",
+        "name": "HTTP 200",
+        "statusCode": "200",
+        "headers": {},
+        "x": 320,
+        "y": 580,
+        "wires": []
     },
     {
         "id": "bbb707e6d14665cb",
