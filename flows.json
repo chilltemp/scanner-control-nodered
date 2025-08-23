@@ -169,7 +169,7 @@
         "page": "",
         "ui": "",
         "name": "",
-        "order": 1,
+        "order": 2,
         "width": 0,
         "height": 0,
         "head": "",
@@ -192,7 +192,7 @@
         "group": "a7febb7f0b4a40fd",
         "name": "Test",
         "label": "Test",
-        "order": 3,
+        "order": 1,
         "width": 1,
         "height": 0,
         "emulateClick": false,
@@ -346,7 +346,7 @@
         "overwriteFile": "true",
         "encoding": "none",
         "x": 880,
-        "y": 180,
+        "y": 100,
         "wires": [
             []
         ]
@@ -368,30 +368,6 @@
         ]
     },
     {
-        "id": "22db1ae3f449818f",
-        "type": "ui-template",
-        "z": "4656208e10c3fbf9",
-        "group": "a7febb7f0b4a40fd",
-        "page": "",
-        "ui": "",
-        "name": "Debug",
-        "order": 2,
-        "width": 0,
-        "height": 0,
-        "head": "",
-        "format": "<template>\n    <pre>\n{{msg.payload}}\n    </pre>\n</template>\n",
-        "storeOutMessages": true,
-        "passthru": true,
-        "resendOnRefresh": true,
-        "templateScope": "local",
-        "className": "",
-        "x": 930,
-        "y": 280,
-        "wires": [
-            []
-        ]
-    },
-    {
         "id": "052a3d82ed134d0e",
         "type": "split",
         "z": "4656208e10c3fbf9",
@@ -403,8 +379,8 @@
         "stream": false,
         "addname": "topic",
         "property": "payload",
-        "x": 230,
-        "y": 160,
+        "x": 110,
+        "y": 240,
         "wires": [
             [
                 "2d543062f8276c94"
@@ -433,10 +409,10 @@
         "reduceInitType": "",
         "reduceFixup": "",
         "x": 770,
-        "y": 280,
+        "y": 260,
         "wires": [
             [
-                "22db1ae3f449818f"
+                "50788d94d7c921d6"
             ]
         ]
     },
@@ -470,8 +446,8 @@
         "checkall": "true",
         "repair": false,
         "outputs": 4,
-        "x": 350,
-        "y": 160,
+        "x": 310,
+        "y": 240,
         "wires": [
             [
                 "56c15d5d46564d81"
