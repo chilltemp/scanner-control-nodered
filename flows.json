@@ -264,20 +264,20 @@
         "height": 1,
         "label": "Mode",
         "className": "",
-        "rounded": true,
+        "rounded": false,
         "useThemeColors": true,
         "passthru": true,
         "options": [
             {
                 "label": "B/W",
-                "icon": "",
+                "icon": "text",
                 "value": "Lineart",
                 "valueType": "str",
                 "color": "#009933"
             },
             {
                 "label": "Color",
-                "icon": "",
+                "icon": "pallet",
                 "value": "Color",
                 "valueType": "str",
                 "color": "#999999"
