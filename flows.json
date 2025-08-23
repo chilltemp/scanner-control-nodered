@@ -1,1 +1,26 @@
-[]
+[
+    {
+        "id": "4656208e10c3fbf9",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "721cd46ac37beeda",
+        "type": "http in",
+        "z": "4656208e10c3fbf9",
+        "name": "Scaner button",
+        "url": "/scan",
+        "method": "get",
+        "upload": false,
+        "skipBodyParsing": false,
+        "swaggerDoc": "",
+        "x": 150,
+        "y": 100,
+        "wires": [
+            []
+        ]
+    }
+]
