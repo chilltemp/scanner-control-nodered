@@ -634,16 +634,19 @@
         "wires": [
             [
                 "2db357398d41178c",
-                "1f5f9bd9b01056c5"
+                "1f5f9bd9b01056c5",
+                "eef3b8da84ce51a1"
             ],
             [
                 "2db357398d41178c",
-                "1f5f9bd9b01056c5"
+                "1f5f9bd9b01056c5",
+                "eef3b8da84ce51a1"
             ],
             [
                 "514d76cf3ae89be9",
                 "2db357398d41178c",
-                "157f04dd344bfb15"
+                "157f04dd344bfb15",
+                "eef3b8da84ce51a1"
             ]
         ]
     },
@@ -840,7 +843,8 @@
         "y": 260,
         "wires": [
             [
-                "dcb176c77603e90e"
+                "dcb176c77603e90e",
+                "d00ecacc8989d764"
             ]
         ]
     },
@@ -907,6 +911,38 @@
         "wires": [
             []
         ]
+    },
+    {
+        "id": "eef3b8da84ce51a1",
+        "type": "debug",
+        "z": "2bc73d300e2bc595",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 720,
+        "y": 380,
+        "wires": []
+    },
+    {
+        "id": "d00ecacc8989d764",
+        "type": "debug",
+        "z": "2bc73d300e2bc595",
+        "name": "debug 2",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 780,
+        "y": 500,
+        "wires": []
     },
     {
         "id": "bbb707e6d14665cb",
