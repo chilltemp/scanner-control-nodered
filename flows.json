@@ -611,7 +611,7 @@
         "z": "4656208e10c3fbf9",
         "group": "a1cff9d3d114b291",
         "name": "",
-        "label": "slider",
+        "label": "white threshold",
         "tooltip": "",
         "order": 5,
         "width": "6",
@@ -632,7 +632,7 @@
         "colorTrack": "",
         "colorThumb": "",
         "showTextField": false,
-        "x": 490,
+        "x": 520,
         "y": 320,
         "wires": [
             []
