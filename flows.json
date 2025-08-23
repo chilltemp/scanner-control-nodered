@@ -631,7 +631,7 @@
         "color": "",
         "colorTrack": "",
         "colorThumb": "",
-        "showTextField": false,
+        "showTextField": true,
         "x": 520,
         "y": 320,
         "wires": [
