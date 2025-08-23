@@ -295,9 +295,7 @@
         "x": 450,
         "y": 540,
         "wires": [
-            [
-                "bcdf4c9509981eff"
-            ]
+            []
         ]
     },
     {
@@ -364,11 +362,11 @@
         "property": "payload",
         "action": "obj",
         "pretty": false,
-        "x": 270,
+        "x": 190,
         "y": 600,
         "wires": [
             [
-                "56c15d5d46564d81"
+                "052a3d82ed134d0e"
             ]
         ]
     },
@@ -410,6 +408,49 @@
         "y": 680,
         "wires": [
             []
+        ]
+    },
+    {
+        "id": "5b320bb776edd097",
+        "type": "join",
+        "z": "4656208e10c3fbf9",
+        "name": "",
+        "mode": "auto",
+        "build": "object",
+        "property": "payload",
+        "propertyType": "msg",
+        "key": "topic",
+        "joiner": "\\n",
+        "joinerType": "str",
+        "useparts": false,
+        "accumulate": "false",
+        "timeout": "",
+        "count": "",
+        "reduceRight": false,
+        "x": 330,
+        "y": 400,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "052a3d82ed134d0e",
+        "type": "split",
+        "z": "4656208e10c3fbf9",
+        "name": "",
+        "splt": "\\n",
+        "spltType": "str",
+        "arraySplt": 1,
+        "arraySpltType": "len",
+        "stream": false,
+        "addname": "value",
+        "property": "payload",
+        "x": 230,
+        "y": 660,
+        "wires": [
+            [
+                "bcdf4c9509981eff"
+            ]
         ]
     }
 ]
