@@ -276,6 +276,13 @@
                 "color": "#009933"
             },
             {
+                "label": "Gray",
+                "icon": "gradient-vertical",
+                "value": "Gray",
+                "valueType": "str",
+                "color": "#ff6666"
+            },
+            {
                 "label": "Color",
                 "icon": "palette",
                 "value": "Color",
