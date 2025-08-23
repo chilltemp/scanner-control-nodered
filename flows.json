@@ -634,19 +634,16 @@
         "wires": [
             [
                 "2db357398d41178c",
-                "1f5f9bd9b01056c5",
-                "eef3b8da84ce51a1"
+                "1f5f9bd9b01056c5"
             ],
             [
                 "2db357398d41178c",
-                "1f5f9bd9b01056c5",
-                "eef3b8da84ce51a1"
+                "1f5f9bd9b01056c5"
             ],
             [
                 "514d76cf3ae89be9",
                 "2db357398d41178c",
-                "157f04dd344bfb15",
-                "eef3b8da84ce51a1"
+                "157f04dd344bfb15"
             ]
         ]
     },
@@ -832,7 +829,7 @@
         "type": "function",
         "z": "2bc73d300e2bc595",
         "name": "Aggregate",
-        "func": "if(msg.clear) {\n    flow.messageBuffer = \"\";\n} else if(typeof msg.payload === 'string') {\n    flow.messageBuffer = flow.messageBuffer + msg.payload;\n} else if(msg.payload?.code === 0) {\n    msg.complete = true;\n}\n\nmsg.payload = flow.messageBuffer;\nreturn msg;",
+        "func": "node.warn(msg);\n\nif(msg.clear) {\n    flow.messageBuffer = \"\";\n} else if(typeof msg.payload === 'string') {\n    flow.messageBuffer = flow.messageBuffer + msg.payload;\n} else if(msg.payload?.code === 0) {\n    msg.complete = true;\n}\n\nmsg.payload = flow.messageBuffer;\n\nnode.warn(msg);\nreturn msg;",
         "outputs": 1,
         "timeout": 0,
         "noerr": 0,
@@ -843,8 +840,7 @@
         "y": 260,
         "wires": [
             [
-                "dcb176c77603e90e",
-                "d00ecacc8989d764"
+                "dcb176c77603e90e"
             ]
         ]
     },
@@ -911,38 +907,6 @@
         "wires": [
             []
         ]
-    },
-    {
-        "id": "eef3b8da84ce51a1",
-        "type": "debug",
-        "z": "2bc73d300e2bc595",
-        "name": "debug 1",
-        "active": true,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "false",
-        "statusVal": "",
-        "statusType": "auto",
-        "x": 720,
-        "y": 380,
-        "wires": []
-    },
-    {
-        "id": "d00ecacc8989d764",
-        "type": "debug",
-        "z": "2bc73d300e2bc595",
-        "name": "debug 2",
-        "active": true,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "false",
-        "statusVal": "",
-        "statusType": "auto",
-        "x": 780,
-        "y": 500,
-        "wires": []
     },
     {
         "id": "bbb707e6d14665cb",
