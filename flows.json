@@ -940,7 +940,7 @@
         "type": "function",
         "z": "2bc73d300e2bc595",
         "name": "Aggregate images",
-        "func": "node.warn(msg);\n\nif(!flow.imageList) {\n    flow.imageList = [];\n}\n\nif(msg.clear) {\n    flow.imageList = [];\n    msg.complete = false;\n} else if(!!msg.payload && !!msg.payload.image) {\n    flow.imageList = flow.imageList.push(msg.payload.image);\n    msg.complete = false;\n} else if(!!msg.payload && msg.payload.code === 0) {\n    msg.complete = true;\n    node.warn(\"Marked complete\")\n}\n\nmsg.payload = flow.imageList;\n\nnode.warn(msg);\nreturn msg;",
+        "func": "node.warn(msg);\n\nif(!flow.imageList) {\n    flow.imageList = [];\n}\n\nif(msg.clear) {\n    flow.imageList = [];\n    msg.complete = false;\n} else if(!!msg.payload && !!msg.payload.image) {\n    flow.imageList.push(msg.payload.image);\n    msg.complete = false;\n} else if(!!msg.payload && msg.payload.code === 0) {\n    msg.complete = true;\n    node.warn(\"Marked complete\")\n}\n\nmsg.payload = flow.imageList;\n\nnode.warn(msg);\nreturn msg;",
         "outputs": 1,
         "timeout": 0,
         "noerr": 0,
