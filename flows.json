@@ -296,7 +296,7 @@
         "y": 540,
         "wires": [
             [
-                "50788d94d7c921d6"
+                "bcdf4c9509981eff"
             ]
         ]
     },
@@ -369,6 +369,22 @@
         "wires": [
             [
                 "56c15d5d46564d81"
+            ]
+        ]
+    },
+    {
+        "id": "bcdf4c9509981eff",
+        "type": "json",
+        "z": "4656208e10c3fbf9",
+        "name": "",
+        "property": "payload",
+        "action": "str",
+        "pretty": false,
+        "x": 510,
+        "y": 660,
+        "wires": [
+            [
+                "50788d94d7c921d6"
             ]
         ]
     }
