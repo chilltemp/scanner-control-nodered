@@ -857,9 +857,7 @@
         "x": 790,
         "y": 40,
         "wires": [
-            [
-                "0ea987fe6ba51cf4"
-            ]
+            []
         ]
     },
     {
@@ -906,8 +904,8 @@
         "complete": "false",
         "statusVal": "",
         "statusType": "auto",
-        "x": 940,
-        "y": 20,
+        "x": 820,
+        "y": 500,
         "wires": []
     },
     {
@@ -926,7 +924,8 @@
         "y": 360,
         "wires": [
             [
-                "dcb176c77603e90e"
+                "dcb176c77603e90e",
+                "0ea987fe6ba51cf4"
             ]
         ]
     },
