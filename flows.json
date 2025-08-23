@@ -642,7 +642,8 @@
             ],
             [
                 "514d76cf3ae89be9",
-                "157f04dd344bfb15"
+                "157f04dd344bfb15",
+                "2db357398d41178c"
             ]
         ]
     },
@@ -658,7 +659,7 @@
         "width": 0,
         "height": 0,
         "head": "",
-        "format": "<template>\n    <pre style=\"white-space: pre-wrap;\">{{msg.payload}}</pre>\n</template>\n<script>\n    export default {\n        watch: {\n            msg: function () {\n                window.scrollTo(0, document.body.scrollHeight);\n            }\n        },\n    }\n</script>\n",
+        "format": "<template>\n    <pre style=\"white-space: pre-wrap;\">{{msg.payload}}</pre>\n</template>\n<script>\n    export default {\n        watch: {\n            msg: function () {\n                if(msg.complete) {\n                    window.scrollTo(0, 0);\n                } else {\n                    window.scrollTo(0, document.body.scrollHeight);\n                }\n                \n            }\n        },\n    }\n</script>\n",
         "storeOutMessages": true,
         "passthru": true,
         "resendOnRefresh": true,
@@ -868,7 +869,7 @@
         "type": "function",
         "z": "2bc73d300e2bc595",
         "name": "Aggregate",
-        "func": "if(msg.clear) {\n    flow.messageBuffer = \"\";\n} else if(typeof msg.payload === 'string') {\n    flow.messageBuffer = flow.messageBuffer + msg.payload;\n}\n\nmsg.payload = flow.messageBuffer;\nreturn msg;",
+        "func": "if(msg.clear) {\n    flow.messageBuffer = \"\";\n} else if(typeof msg.payload === 'string') {\n    flow.messageBuffer = flow.messageBuffer + msg.payload;\n} else if(typeof msg.payload === 'object' && msg.payload === 0) {\n    msg.complete = true;\n}\n\nmsg.payload = flow.messageBuffer;\nreturn msg;",
         "outputs": 1,
         "timeout": 0,
         "noerr": 0,
