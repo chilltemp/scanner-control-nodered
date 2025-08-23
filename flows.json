@@ -892,19 +892,19 @@
         "group": "a7febb7f0b4a40fd",
         "page": "",
         "ui": "",
-        "name": "Images & Status",
-        "order": 1,
+        "name": "Images",
+        "order": 2,
         "width": 0,
         "height": 0,
         "head": "",
-        "format": "<template>\n<!-- <pre style=\"white-space: pre-wrap; border-bottom: 1px solid gray;\">{{msg.payload}}</pre> -->\n<div class=\"preview\">\n    <div v-for=\"item in msg.payload\">\n        <embed  \n            :src=\"`/static/${item}#toolbar=0&navpanes=0&scrollbar=0`\" \n            type=\"application/pdf\" \n            width=\"300px\" \n            height=\"400px\" />\n    </div>\n    <h1 >Scanning</h1>\n</div>\n</template>\n\n<style>\n.preview {\n    display: flex;\n    flex-wrap: wrap;\n}\n.hide {\n    display: none;\n}\n</style>\n\n<script>\n    export default {\n        watch: {\n            msg: function () {\n                const msg = JSON.parse(JSON.stringify(this.msg));;\n                // console.log(\"watch:\", msg);\n                if(msg.complete) {\n                    console.log(\"watch: TOP\");\n                    window.scrollTo(0, document.body.scrollHeight + 100);\n                    setTimeout(() => window.scrollTo(0, 0), 3000);\n                } else {\n                    console.log(\"watch: BOTTOM\");\n                    window.scrollTo(0, document.body.scrollHeight + 100);\n                }\n                \n            }\n        },\n    }\n</script>\n",
+        "format": "<template>\n<!-- <pre style=\"white-space: pre-wrap; border-bottom: 1px solid gray;\">{{msg.payload}}</pre> -->\n<div class=\"preview\">\n    <div v-for=\"item in msg.payload\">\n        <embed  \n            :src=\"`/static/${item}#toolbar=0&navpanes=0&scrollbar=0`\" \n            type=\"application/pdf\" \n            width=\"300px\" \n            height=\"400px\" />\n    </div>\n</div>\n</template>\n\n<style>\n.preview {\n    display: flex;\n    flex-wrap: wrap;\n}\n.hide {\n    display: none;\n}\n</style>\n\n<script>\n    export default {\n        watch: {\n            msg: function () {\n                const msg = JSON.parse(JSON.stringify(this.msg));;\n                // console.log(\"watch:\", msg);\n                if(msg.complete) {\n                    console.log(\"watch: TOP\");\n                    window.scrollTo(0, document.body.scrollHeight + 100);\n                    setTimeout(() => window.scrollTo(0, 0), 3000);\n                } else {\n                    console.log(\"watch: BOTTOM\");\n                    window.scrollTo(0, document.body.scrollHeight + 100);\n                }\n                \n            }\n        },\n    }\n</script>\n",
         "storeOutMessages": true,
         "passthru": true,
         "resendOnRefresh": true,
         "templateScope": "local",
         "className": "",
-        "x": 780,
-        "y": 660,
+        "x": 960,
+        "y": 600,
         "wires": [
             []
         ]
@@ -1008,7 +1008,7 @@
             {
                 "t": "set",
                 "p": "scanning",
-                "pt": "flow",
+                "pt": "msg",
                 "to": "false",
                 "tot": "bool"
             }
@@ -1021,7 +1021,9 @@
         "x": 780,
         "y": 500,
         "wires": [
-            []
+            [
+                "c68c8ec1825a213e"
+            ]
         ]
     },
     {
@@ -1033,7 +1035,7 @@
             {
                 "t": "set",
                 "p": "scanning",
-                "pt": "flow",
+                "pt": "msg",
                 "to": "true",
                 "tot": "bool"
             }
@@ -1046,7 +1048,9 @@
         "x": 770,
         "y": 460,
         "wires": [
-            []
+            [
+                "c68c8ec1825a213e"
+            ]
         ]
     },
     {
@@ -1083,6 +1087,30 @@
         "x": 800,
         "y": 420,
         "wires": []
+    },
+    {
+        "id": "c68c8ec1825a213e",
+        "type": "ui-template",
+        "z": "2bc73d300e2bc595",
+        "group": "a7febb7f0b4a40fd",
+        "page": "",
+        "ui": "",
+        "name": "Status",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "head": "",
+        "format": "<template>\n<h1 :class=\"!!msg.scanning ? '' : 'hide'\">Scanning...</h1>\n</template>\n\n<style>\n.hide {\n    display: none;\n}\n</style>",
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 950,
+        "y": 480,
+        "wires": [
+            []
+        ]
     },
     {
         "id": "bbb707e6d14665cb",
