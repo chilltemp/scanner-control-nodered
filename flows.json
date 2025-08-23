@@ -29,11 +29,11 @@
         "showPathInSidebar": false,
         "headerContent": "page",
         "navigationStyle": "default",
-        "titleBarStyle": "default",
+        "titleBarStyle": "hidden",
         "showReconnectNotification": true,
         "notificationDisplayTime": 1,
         "showDisconnectNotification": true,
-        "allowInstall": true
+        "allowInstall": false
     },
     {
         "id": "6e760b3c54ea7f3c",
