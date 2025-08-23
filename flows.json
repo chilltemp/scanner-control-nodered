@@ -120,8 +120,8 @@
         "upload": false,
         "skipBodyParsing": false,
         "swaggerDoc": "",
-        "x": 150,
-        "y": 100,
+        "x": 130,
+        "y": 400,
         "wires": [
             [
                 "caaa6776e77854ce"
@@ -135,8 +135,8 @@
         "name": "200",
         "statusCode": "200",
         "headers": {},
-        "x": 810,
-        "y": 380,
+        "x": 770,
+        "y": 440,
         "wires": []
     },
     {
@@ -151,8 +151,8 @@
         "winHide": false,
         "oldrc": false,
         "name": "",
-        "x": 440,
-        "y": 140,
+        "x": 420,
+        "y": 420,
         "wires": [
             [
                 "dcb176c77603e90e"
@@ -184,8 +184,8 @@
         "resendOnRefresh": true,
         "templateScope": "local",
         "className": "",
-        "x": 800,
-        "y": 240,
+        "x": 760,
+        "y": 400,
         "wires": [
             []
         ]
@@ -221,8 +221,8 @@
         "enablePointerup": false,
         "pointerupPayload": "",
         "pointerupPayloadType": "str",
-        "x": 110,
-        "y": 220,
+        "x": 150,
+        "y": 460,
         "wires": [
             [
                 "caaa6776e77854ce"
@@ -247,8 +247,8 @@
         "raw": false,
         "className": "",
         "name": "",
-        "x": 770,
-        "y": 500,
+        "x": 750,
+        "y": 480,
         "wires": [
             []
         ]
@@ -293,7 +293,7 @@
         "topic": "topic",
         "topicType": "msg",
         "x": 530,
-        "y": 580,
+        "y": 60,
         "wires": [
             [
                 "1e59d82eac448177"
@@ -312,8 +312,8 @@
         "sendError": false,
         "encoding": "none",
         "allProps": false,
-        "x": 220,
-        "y": 500,
+        "x": 180,
+        "y": 100,
         "wires": [
             [
                 "eb6e4d8d8638c898"
@@ -331,8 +331,8 @@
         "once": true,
         "onceDelay": 0.1,
         "topic": "",
-        "x": 80,
-        "y": 360,
+        "x": 120,
+        "y": 40,
         "wires": [
             [
                 "9ec23c58fa5c06b9"
@@ -350,8 +350,8 @@
         "createDir": false,
         "overwriteFile": "true",
         "encoding": "none",
-        "x": 800,
-        "y": 720,
+        "x": 880,
+        "y": 180,
         "wires": [
             []
         ]
@@ -364,8 +364,8 @@
         "property": "payload",
         "action": "obj",
         "pretty": false,
-        "x": 190,
-        "y": 600,
+        "x": 110,
+        "y": 160,
         "wires": [
             [
                 "052a3d82ed134d0e"
@@ -380,12 +380,10 @@
         "property": "payload",
         "action": "str",
         "pretty": false,
-        "x": 730,
-        "y": 660,
+        "x": 590,
+        "y": 340,
         "wires": [
-            [
-                "22db1ae3f449818f"
-            ]
+            []
         ]
     },
     {
@@ -400,37 +398,14 @@
         "width": 0,
         "height": 0,
         "head": "",
-        "format": "<template>\n    <pre>\n{{msg}}\n    </pre>\n</template>\n",
+        "format": "<template>\n    <pre>\n{{msg.payload}}\n    </pre>\n</template>\n",
         "storeOutMessages": true,
         "passthru": true,
         "resendOnRefresh": true,
         "templateScope": "local",
         "className": "",
-        "x": 850,
-        "y": 660,
-        "wires": [
-            []
-        ]
-    },
-    {
-        "id": "5b320bb776edd097",
-        "type": "join",
-        "z": "4656208e10c3fbf9",
-        "name": "",
-        "mode": "auto",
-        "build": "object",
-        "property": "payload",
-        "propertyType": "msg",
-        "key": "topic",
-        "joiner": "\\n",
-        "joinerType": "str",
-        "useparts": false,
-        "accumulate": "false",
-        "timeout": "",
-        "count": "",
-        "reduceRight": false,
-        "x": 330,
-        "y": 400,
+        "x": 950,
+        "y": 120,
         "wires": [
             []
         ]
@@ -448,7 +423,7 @@
         "addname": "topic",
         "property": "payload",
         "x": 230,
-        "y": 660,
+        "y": 160,
         "wires": [
             [
                 "2d543062f8276c94"
@@ -476,11 +451,11 @@
         "reduceInit": "",
         "reduceInitType": "",
         "reduceFixup": "",
-        "x": 710,
-        "y": 600,
+        "x": 810,
+        "y": 60,
         "wires": [
             [
-                "bcdf4c9509981eff"
+                "22db1ae3f449818f"
             ]
         ]
     },
@@ -504,8 +479,8 @@
         "checkall": "true",
         "repair": false,
         "outputs": 2,
-        "x": 390,
-        "y": 660,
+        "x": 350,
+        "y": 160,
         "wires": [
             [
                 "56c15d5d46564d81"
