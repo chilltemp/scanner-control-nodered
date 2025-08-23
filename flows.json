@@ -124,7 +124,7 @@
         "y": 100,
         "wires": [
             [
-                "56c15d5d46564d81"
+                "caaa6776e77854ce"
             ]
         ]
     },
@@ -152,7 +152,7 @@
         "oldrc": false,
         "name": "",
         "x": 440,
-        "y": 460,
+        "y": 140,
         "wires": [
             [
                 "dcb176c77603e90e"
@@ -225,7 +225,7 @@
         "y": 220,
         "wires": [
             [
-                "56c15d5d46564d81"
+                "caaa6776e77854ce"
             ]
         ]
     },
@@ -292,11 +292,83 @@
         ],
         "topic": "mode",
         "topicType": "msg",
-        "x": 330,
-        "y": 260,
+        "x": 450,
+        "y": 540,
         "wires": [
             [
-                "caaa6776e77854ce"
+                "50788d94d7c921d6"
+            ]
+        ]
+    },
+    {
+        "id": "9ec23c58fa5c06b9",
+        "type": "file in",
+        "z": "4656208e10c3fbf9",
+        "name": "",
+        "filename": "/home/pi/scan-config.json",
+        "filenameType": "str",
+        "format": "utf8",
+        "chunk": false,
+        "sendError": false,
+        "encoding": "none",
+        "allProps": false,
+        "x": 220,
+        "y": 500,
+        "wires": [
+            [
+                "eb6e4d8d8638c898"
+            ]
+        ]
+    },
+    {
+        "id": "8ecb0695c2a9bf5f",
+        "type": "inject",
+        "z": "4656208e10c3fbf9",
+        "name": "On start",
+        "props": [],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "topic": "",
+        "x": 80,
+        "y": 360,
+        "wires": [
+            [
+                "9ec23c58fa5c06b9"
+            ]
+        ]
+    },
+    {
+        "id": "50788d94d7c921d6",
+        "type": "file",
+        "z": "4656208e10c3fbf9",
+        "name": "",
+        "filename": "/home/pi/scan-config.json",
+        "filenameType": "str",
+        "appendNewline": true,
+        "createDir": false,
+        "overwriteFile": "true",
+        "encoding": "none",
+        "x": 700,
+        "y": 600,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "eb6e4d8d8638c898",
+        "type": "json",
+        "z": "4656208e10c3fbf9",
+        "name": "",
+        "property": "payload",
+        "action": "obj",
+        "pretty": false,
+        "x": 270,
+        "y": 600,
+        "wires": [
+            [
+                "56c15d5d46564d81"
             ]
         ]
     }
