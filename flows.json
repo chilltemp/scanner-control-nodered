@@ -621,7 +621,7 @@
         "topic": "topic",
         "topicType": "msg",
         "thumbLabel": "true",
-        "showTicks": "always",
+        "showTicks": "true",
         "min": "50",
         "max": "100",
         "step": "0.5",
