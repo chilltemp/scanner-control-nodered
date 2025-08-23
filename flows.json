@@ -913,7 +913,7 @@
         "type": "function",
         "z": "2bc73d300e2bc595",
         "name": "Aggregate",
-        "func": "if(msg.clear) {\n    flow.messageBuffer = \"\";\n} else if(typeof msg.payload === 'string') {\n    flow.messageBuffer += msg.payload;\n}\n\nmsg.payload === flow.messageBuffer;\nreturn msg;",
+        "func": "node.warn(flow.messageBuffer);\n\nif(msg.clear) {\n    flow.messageBuffer = \"\";\n} else if(typeof msg.payload === 'string') {\n    flow.messageBuffer = flow.messageBuffer + msg.payload;\n}\n\nmsg.payload === flow.messageBuffer;\nreturn msg;",
         "outputs": 1,
         "timeout": 0,
         "noerr": 0,
