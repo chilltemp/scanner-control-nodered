@@ -80,20 +80,34 @@
         "order": 1,
         "className": "",
         "visible": true,
-        "disabled": "false"
+        "disabled": false
     },
     {
         "id": "a7febb7f0b4a40fd",
         "type": "ui-group",
-        "name": "Group 1",
+        "name": "Output",
         "page": "03f5eaf267a5572f",
-        "width": 6,
-        "height": 1,
-        "order": 1,
-        "showTitle": true,
+        "width": "9",
+        "height": "3",
+        "order": 2,
+        "showTitle": false,
         "className": "",
-        "visible": true,
-        "disabled": false,
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "a1cff9d3d114b291",
+        "type": "ui-group",
+        "name": "Controls",
+        "page": "03f5eaf267a5572f",
+        "width": "3",
+        "height": "3",
+        "order": 1,
+        "showTitle": false,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
         "groupType": "default"
     },
     {
@@ -154,7 +168,7 @@
         "id": "dcb176c77603e90e",
         "type": "ui-template",
         "z": "4656208e10c3fbf9",
-        "group": "a7febb7f0b4a40fd",
+        "group": "a1cff9d3d114b291",
         "page": "",
         "ui": "",
         "name": "",
@@ -233,6 +247,44 @@
         "name": "",
         "x": 530,
         "y": 280,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "56c15d5d46564d81",
+        "type": "ui-button-group",
+        "z": "4656208e10c3fbf9",
+        "name": "Mode",
+        "group": "a1cff9d3d114b291",
+        "order": 1,
+        "width": 6,
+        "height": 1,
+        "label": "Mode",
+        "className": "",
+        "rounded": true,
+        "useThemeColors": true,
+        "passthru": true,
+        "options": [
+            {
+                "label": "B/W",
+                "icon": "",
+                "value": "Lineart",
+                "valueType": "str",
+                "color": "#009933"
+            },
+            {
+                "label": "Color",
+                "icon": "",
+                "value": "Color",
+                "valueType": "str",
+                "color": "#999999"
+            }
+        ],
+        "topic": "mode",
+        "topicType": "msg",
+        "x": 190,
+        "y": 480,
         "wires": [
             []
         ]
