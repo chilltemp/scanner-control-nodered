@@ -384,8 +384,33 @@
         "y": 660,
         "wires": [
             [
-                "50788d94d7c921d6"
+                "50788d94d7c921d6",
+                "22db1ae3f449818f"
             ]
+        ]
+    },
+    {
+        "id": "22db1ae3f449818f",
+        "type": "ui-template",
+        "z": "4656208e10c3fbf9",
+        "group": "a7febb7f0b4a40fd",
+        "page": "",
+        "ui": "",
+        "name": "Debug",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "head": "",
+        "format": "<template>\n    <pre>\n{{msg.payload}}\n    </pre>\n</template>\n",
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 690,
+        "y": 680,
+        "wires": [
+            []
         ]
     }
 ]
