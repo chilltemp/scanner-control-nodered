@@ -2,7 +2,15 @@
     {
         "id": "4656208e10c3fbf9",
         "type": "tab",
-        "label": "Flow 1",
+        "label": "Settings",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "2bc73d300e2bc595",
+        "type": "tab",
+        "label": "Scan Button",
         "disabled": false,
         "info": "",
         "env": []
@@ -104,149 +112,6 @@
         "visible": "true",
         "disabled": "false",
         "groupType": "default"
-    },
-    {
-        "id": "721cd46ac37beeda",
-        "type": "http in",
-        "z": "4656208e10c3fbf9",
-        "name": "Scaner button",
-        "url": "/scan",
-        "method": "get",
-        "upload": false,
-        "skipBodyParsing": false,
-        "swaggerDoc": "",
-        "x": 110,
-        "y": 360,
-        "wires": [
-            [
-                "4212e0408ca67d7a"
-            ]
-        ]
-    },
-    {
-        "id": "514d76cf3ae89be9",
-        "type": "http response",
-        "z": "4656208e10c3fbf9",
-        "name": "200",
-        "statusCode": "200",
-        "headers": {},
-        "x": 770,
-        "y": 440,
-        "wires": []
-    },
-    {
-        "id": "caaa6776e77854ce",
-        "type": "exec",
-        "z": "4656208e10c3fbf9",
-        "command": "/home/pi/sane-scan-pdf/scan",
-        "addpay": "payload",
-        "append": "",
-        "useSpawn": "true",
-        "timer": "",
-        "winHide": false,
-        "oldrc": false,
-        "name": "",
-        "x": 450,
-        "y": 420,
-        "wires": [
-            [
-                "dcb176c77603e90e"
-            ],
-            [
-                "dcb176c77603e90e"
-            ],
-            [
-                "514d76cf3ae89be9",
-                "081641ec80046ca1"
-            ]
-        ]
-    },
-    {
-        "id": "dcb176c77603e90e",
-        "type": "ui-template",
-        "z": "4656208e10c3fbf9",
-        "group": "a7febb7f0b4a40fd",
-        "page": "",
-        "ui": "",
-        "name": "",
-        "order": 2,
-        "width": 0,
-        "height": 0,
-        "head": "",
-        "format": "<template>\n    <pre>\n{{msg.payload}}\n    </pre>\n</template>\n",
-        "storeOutMessages": true,
-        "passthru": true,
-        "resendOnRefresh": true,
-        "templateScope": "local",
-        "className": "",
-        "x": 760,
-        "y": 400,
-        "wires": [
-            []
-        ]
-    },
-    {
-        "id": "9cad18b6991fc1b3",
-        "type": "ui-button",
-        "z": "4656208e10c3fbf9",
-        "group": "",
-        "name": "Test",
-        "label": "Test",
-        "order": 1,
-        "width": 1,
-        "height": 0,
-        "emulateClick": false,
-        "tooltip": "",
-        "color": "",
-        "bgcolor": "",
-        "className": "",
-        "icon": "",
-        "iconPosition": "left",
-        "payload": "",
-        "payloadType": "str",
-        "topic": "topic",
-        "topicType": "msg",
-        "buttonColor": "",
-        "textColor": "",
-        "iconColor": "",
-        "enableClick": true,
-        "enablePointerdown": false,
-        "pointerdownPayload": "",
-        "pointerdownPayloadType": "str",
-        "enablePointerup": false,
-        "pointerupPayload": "",
-        "pointerupPayloadType": "str",
-        "x": 90,
-        "y": 400,
-        "wires": [
-            [
-                "4212e0408ca67d7a"
-            ]
-        ]
-    },
-    {
-        "id": "081641ec80046ca1",
-        "type": "ui-notification",
-        "z": "4656208e10c3fbf9",
-        "ui": "baf8eb39206e7573",
-        "position": "top right",
-        "colorDefault": true,
-        "color": "#000000",
-        "displayTime": "3",
-        "showCountdown": true,
-        "outputs": 1,
-        "allowDismiss": true,
-        "dismissText": "Close",
-        "allowConfirm": false,
-        "confirmText": "Confirm",
-        "raw": false,
-        "className": "",
-        "name": "",
-        "x": 750,
-        "y": 480,
-        "wires": [
-            []
-        ]
     },
     {
         "id": "56c15d5d46564d81",
@@ -412,8 +277,7 @@
         "y": 260,
         "wires": [
             [
-                "50788d94d7c921d6",
-                "dcb176c77603e90e"
+                "50788d94d7c921d6"
             ]
         ]
     },
@@ -568,62 +432,6 @@
         ]
     },
     {
-        "id": "4212e0408ca67d7a",
-        "type": "file in",
-        "z": "4656208e10c3fbf9",
-        "name": "",
-        "filename": "/home/pi/scan-config.json",
-        "filenameType": "str",
-        "format": "utf8",
-        "chunk": false,
-        "sendError": false,
-        "encoding": "none",
-        "allProps": false,
-        "x": 160,
-        "y": 520,
-        "wires": [
-            [
-                "a30fab1ef5985631"
-            ]
-        ]
-    },
-    {
-        "id": "a30fab1ef5985631",
-        "type": "json",
-        "z": "4656208e10c3fbf9",
-        "name": "",
-        "property": "payload",
-        "action": "obj",
-        "pretty": false,
-        "x": 90,
-        "y": 580,
-        "wires": [
-            [
-                "e333cb39827eae9c"
-            ]
-        ]
-    },
-    {
-        "id": "7187c6074f6aedac",
-        "type": "template",
-        "z": "4656208e10c3fbf9",
-        "name": "args",
-        "field": "payload",
-        "fieldType": "msg",
-        "format": "handlebars",
-        "syntax": "mustache",
-        "template": "{{#payload.duplex}}-d{{/payload.duplex}} -r {{payload.dpi}} -v -m {{payload.mode}} {{#payload.skipBlank}}--skip-empty-pages --white-threshold {{payload.whiteThreshold}}{{/payload.skipBlank}} -o /home/pi/scans/scan-{{payload.time}}.pdf",
-        "output": "str",
-        "x": 390,
-        "y": 600,
-        "wires": [
-            [
-                "dcb176c77603e90e",
-                "514d76cf3ae89be9"
-            ]
-        ]
-    },
-    {
         "id": "c5e8235d92371afb",
         "type": "ui-slider",
         "z": "4656208e10c3fbf9",
@@ -693,9 +501,169 @@
         ]
     },
     {
+        "id": "721cd46ac37beeda",
+        "type": "http in",
+        "z": "2bc73d300e2bc595",
+        "name": "Scaner button",
+        "url": "/scan",
+        "method": "get",
+        "upload": false,
+        "skipBodyParsing": false,
+        "swaggerDoc": "",
+        "x": 130,
+        "y": 80,
+        "wires": [
+            [
+                "4212e0408ca67d7a"
+            ]
+        ]
+    },
+    {
+        "id": "514d76cf3ae89be9",
+        "type": "http response",
+        "z": "2bc73d300e2bc595",
+        "name": "200",
+        "statusCode": "200",
+        "headers": {},
+        "x": 790,
+        "y": 80,
+        "wires": []
+    },
+    {
+        "id": "caaa6776e77854ce",
+        "type": "exec",
+        "z": "2bc73d300e2bc595",
+        "command": "/home/pi/sane-scan-pdf/scan",
+        "addpay": "payload",
+        "append": "",
+        "useSpawn": "true",
+        "timer": "",
+        "winHide": false,
+        "oldrc": false,
+        "name": "",
+        "x": 470,
+        "y": 60,
+        "wires": [
+            [
+                "dcb176c77603e90e"
+            ],
+            [
+                "dcb176c77603e90e"
+            ],
+            [
+                "514d76cf3ae89be9",
+                "081641ec80046ca1"
+            ]
+        ]
+    },
+    {
+        "id": "dcb176c77603e90e",
+        "type": "ui-template",
+        "z": "2bc73d300e2bc595",
+        "group": "a7febb7f0b4a40fd",
+        "page": "",
+        "ui": "",
+        "name": "",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "head": "",
+        "format": "<template>\n    <pre>\n{{msg.payload}}\n    </pre>\n</template>\n",
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 780,
+        "y": 40,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "081641ec80046ca1",
+        "type": "ui-notification",
+        "z": "2bc73d300e2bc595",
+        "ui": "baf8eb39206e7573",
+        "position": "top right",
+        "colorDefault": true,
+        "color": "#000000",
+        "displayTime": "3",
+        "showCountdown": true,
+        "outputs": 1,
+        "allowDismiss": true,
+        "dismissText": "Close",
+        "allowConfirm": false,
+        "confirmText": "Confirm",
+        "raw": false,
+        "className": "",
+        "name": "",
+        "x": 770,
+        "y": 120,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "4212e0408ca67d7a",
+        "type": "file in",
+        "z": "2bc73d300e2bc595",
+        "name": "",
+        "filename": "/home/pi/scan-config.json",
+        "filenameType": "str",
+        "format": "utf8",
+        "chunk": false,
+        "sendError": false,
+        "encoding": "none",
+        "allProps": false,
+        "x": 180,
+        "y": 160,
+        "wires": [
+            [
+                "a30fab1ef5985631"
+            ]
+        ]
+    },
+    {
+        "id": "a30fab1ef5985631",
+        "type": "json",
+        "z": "2bc73d300e2bc595",
+        "name": "",
+        "property": "payload",
+        "action": "obj",
+        "pretty": false,
+        "x": 110,
+        "y": 220,
+        "wires": [
+            [
+                "e333cb39827eae9c"
+            ]
+        ]
+    },
+    {
+        "id": "7187c6074f6aedac",
+        "type": "template",
+        "z": "2bc73d300e2bc595",
+        "name": "args",
+        "field": "payload",
+        "fieldType": "msg",
+        "format": "handlebars",
+        "syntax": "mustache",
+        "template": "{{#payload.duplex}}-d{{/payload.duplex}} -r {{payload.dpi}} -v -m {{payload.mode}} {{#payload.skipBlank}}--skip-empty-pages --white-threshold {{payload.whiteThreshold}}{{/payload.skipBlank}} -o /home/pi/scans/scan-{{payload.time}}.pdf",
+        "output": "str",
+        "x": 410,
+        "y": 240,
+        "wires": [
+            [
+                "dcb176c77603e90e",
+                "514d76cf3ae89be9"
+            ]
+        ]
+    },
+    {
         "id": "e333cb39827eae9c",
         "type": "function",
-        "z": "4656208e10c3fbf9",
+        "z": "2bc73d300e2bc595",
         "name": "date time",
         "func": "const now = new Date();\n\n// Get date components\nconst year = now.getFullYear();\nconst month = String(now.getMonth() + 1).padStart(2, '0'); // Months are 0-indexed\nconst day = String(now.getDate()).padStart(2, '0');\n\n// Get time components\nconst hours = String(now.getHours()).padStart(2, '0');\nconst minutes = String(now.getMinutes()).padStart(2, '0');\nconst seconds = String(now.getSeconds()).padStart(2, '0');\n\n// Construct the filename\nmsg.payload.time = `${year}-${month}-${day}_${hours}-${minutes}`;\n\nreturn msg;",
         "outputs": 1,
@@ -704,8 +672,8 @@
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 100,
-        "y": 640,
+        "x": 120,
+        "y": 280,
         "wires": [
             [
                 "7187c6074f6aedac"
