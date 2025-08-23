@@ -639,7 +639,7 @@
         "page": "",
         "ui": "",
         "name": "Full log",
-        "order": 2,
+        "order": 3,
         "width": 0,
         "height": 0,
         "head": "",
@@ -756,7 +756,7 @@
         "page": "",
         "ui": "",
         "name": "show command",
-        "order": 1,
+        "order": 2,
         "width": 0,
         "height": 0,
         "head": "",
@@ -884,6 +884,30 @@
         "x": 920,
         "y": 400,
         "wires": []
+    },
+    {
+        "id": "dbcc45d2c875a6dc",
+        "type": "ui-template",
+        "z": "2bc73d300e2bc595",
+        "group": "a7febb7f0b4a40fd",
+        "page": "",
+        "ui": "",
+        "name": "",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "head": "",
+        "format": "<template>\n    <img src=\"/static/test.png\" />\n</template>\n\n<style>\n    /* define any styles here - supports raw CSS */\n    .my-class {\n        color: red;\n    }\n</style>",
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 620,
+        "y": 540,
+        "wires": [
+            []
+        ]
     },
     {
         "id": "bbb707e6d14665cb",
