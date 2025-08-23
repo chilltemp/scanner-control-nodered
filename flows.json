@@ -36,7 +36,7 @@
         ],
         "showPathInSidebar": false,
         "headerContent": "page",
-        "navigationStyle": "icon",
+        "navigationStyle": "default",
         "titleBarStyle": "default",
         "showReconnectNotification": true,
         "notificationDisplayTime": 1,
