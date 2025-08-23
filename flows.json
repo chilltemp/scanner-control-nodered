@@ -649,7 +649,7 @@
         "templateScope": "local",
         "className": "",
         "x": 780,
-        "y": 240,
+        "y": 320,
         "wires": [
             []
         ]
@@ -783,7 +783,7 @@
         "width": 0,
         "height": 0,
         "head": "",
-        "format": "<pre style=\"white-space: pre-wrap; margin: 0; padding: 0;\">{{msg.payload}}</pre>\n\n",
+        "format": "<pre style=\"white-space: pre-wrap; border-bottom: 1px solid gray;\">{{msg.payload}}</pre>\n\n",
         "storeOutMessages": true,
         "passthru": true,
         "resendOnRefresh": true,
