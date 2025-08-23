@@ -157,7 +157,7 @@
         "page": "",
         "ui": "",
         "name": "",
-        "order": 1,
+        "order": 2,
         "width": 0,
         "height": 0,
         "head": "",
@@ -171,6 +171,45 @@
         "y": 60,
         "wires": [
             []
+        ]
+    },
+    {
+        "id": "9cad18b6991fc1b3",
+        "type": "ui-button",
+        "z": "4656208e10c3fbf9",
+        "group": "a7febb7f0b4a40fd",
+        "name": "Test",
+        "label": "button",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 110,
+        "y": 220,
+        "wires": [
+            [
+                "caaa6776e77854ce"
+            ]
         ]
     }
 ]
