@@ -643,8 +643,8 @@
         "timer": "",
         "winHide": false,
         "oldrc": false,
-        "name": "scan",
-        "x": 390,
+        "name": "run scaner",
+        "x": 370,
         "y": 280,
         "wires": [
             [
@@ -770,7 +770,7 @@
             "c7a7cb0dfd66a8ae"
         ],
         "x": 130,
-        "y": 420,
+        "y": 440,
         "wires": [
             [
                 "fa655689155eb81a"
@@ -828,8 +828,8 @@
         "from": "",
         "to": "",
         "reg": false,
-        "x": 330,
-        "y": 420,
+        "x": 370,
+        "y": 440,
         "wires": [
             [
                 "92d0d5d5230e23fc",
@@ -906,19 +906,19 @@
         "group": "a7febb7f0b4a40fd",
         "page": "",
         "ui": "",
-        "name": "Images",
+        "name": "Images & Status",
         "order": 1,
         "width": 0,
         "height": 0,
         "head": "",
-        "format": "<template>\n<!-- <pre style=\"white-space: pre-wrap; border-bottom: 1px solid gray;\">{{msg.payload}}</pre> -->\n<div class=\"preview\">\n    <div v-for=\"item in msg.payload\">\n        <embed  \n            :src=\"`/static/${item}#toolbar=0&navpanes=0&scrollbar=0`\" \n            type=\"application/pdf\" \n            width=\"300px\" \n            height=\"400px\" />\n    </div>\n</div>\n</template>\n\n<style>\n.preview {\n    display: flex;\n    flex-wrap: wrap;\n}\n</style>\n\n<script>\n    export default {\n        watch: {\n            msg: function () {\n                const msg = JSON.parse(JSON.stringify(this.msg));;\n                // console.log(\"watch:\", msg);\n                if(msg.complete) {\n                    console.log(\"watch: TOP\");\n                    window.scrollTo(0, document.body.scrollHeight + 100);\n                    setTimeout(() => window.scrollTo(0, 0), 3000);\n                } else {\n                    console.log(\"watch: BOTTOM\");\n                    window.scrollTo(0, document.body.scrollHeight + 100);\n                }\n                \n            }\n        },\n    }\n</script>\n",
+        "format": "<template>\n<!-- <pre style=\"white-space: pre-wrap; border-bottom: 1px solid gray;\">{{msg.payload}}</pre> -->\n<div class=\"preview\">\n    <div v-for=\"item in msg.payload\">\n        <embed  \n            :src=\"`/static/${item}#toolbar=0&navpanes=0&scrollbar=0`\" \n            type=\"application/pdf\" \n            width=\"300px\" \n            height=\"400px\" />\n    </div>\n    <h1 :class=\"flow.scanning === '' ? 'hide'\"\">Scanning</h1>\n</div>\n</template>\n\n<style>\n.preview {\n    display: flex;\n    flex-wrap: wrap;\n}\n.hide {\n    display: none;\n}\n</style>\n\n<script>\n    export default {\n        watch: {\n            msg: function () {\n                const msg = JSON.parse(JSON.stringify(this.msg));;\n                // console.log(\"watch:\", msg);\n                if(msg.complete) {\n                    console.log(\"watch: TOP\");\n                    window.scrollTo(0, document.body.scrollHeight + 100);\n                    setTimeout(() => window.scrollTo(0, 0), 3000);\n                } else {\n                    console.log(\"watch: BOTTOM\");\n                    window.scrollTo(0, document.body.scrollHeight + 100);\n                }\n                \n            }\n        },\n    }\n</script>\n",
         "storeOutMessages": true,
         "passthru": true,
         "resendOnRefresh": true,
         "templateScope": "local",
         "className": "",
         "x": 780,
-        "y": 540,
+        "y": 660,
         "wires": [
             []
         ]
@@ -934,7 +934,7 @@
         "skipBodyParsing": false,
         "swaggerDoc": "",
         "x": 120,
-        "y": 540,
+        "y": 600,
         "wires": [
             [
                 "679bdae193a09e84",
@@ -949,8 +949,8 @@
         "name": "HTTP 200",
         "statusCode": "200",
         "headers": {},
-        "x": 340,
-        "y": 520,
+        "x": 360,
+        "y": 620,
         "wires": []
     },
     {
@@ -965,42 +965,12 @@
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 570,
-        "y": 540,
+        "x": 790,
+        "y": 600,
         "wires": [
             [
                 "dbcc45d2c875a6dc"
             ]
-        ]
-    },
-    {
-        "id": "64f12a1baa9d517c",
-        "type": "ui-control",
-        "z": "2bc73d300e2bc595",
-        "name": "",
-        "ui": "baf8eb39206e7573",
-        "events": "all",
-        "x": 780,
-        "y": 660,
-        "wires": [
-            []
-        ]
-    },
-    {
-        "id": "dcd3086e87d6f43c",
-        "type": "ui-markdown",
-        "z": "2bc73d300e2bc595",
-        "group": "ca95cd6bbcddcdd9",
-        "name": "Scanning Label",
-        "order": 1,
-        "width": 0,
-        "height": 0,
-        "content": "# Scanning...",
-        "className": "",
-        "x": 140,
-        "y": 700,
-        "wires": [
-            []
         ]
     },
     {
@@ -1037,24 +1007,24 @@
         "id": "08ce8f236e74d081",
         "type": "comment",
         "z": "2bc73d300e2bc595",
-        "name": "images on Scan tab",
+        "name": "Output on Scan tab",
         "info": "",
-        "x": 810,
-        "y": 500,
+        "x": 790,
+        "y": 560,
         "wires": []
     },
     {
         "id": "4d2b2b2ef29e9242",
         "type": "change",
         "z": "2bc73d300e2bc595",
-        "name": "UI: not running",
+        "name": "UI: not scanning",
         "rules": [
             {
                 "t": "set",
-                "p": "payload",
-                "pt": "msg",
-                "to": "{\"groups\":{\"hide\":[\"Running\"]}}",
-                "tot": "json"
+                "p": "scanning",
+                "pt": "flow",
+                "to": "false",
+                "tot": "bool"
             }
         ],
         "action": "",
@@ -1062,26 +1032,24 @@
         "from": "",
         "to": "",
         "reg": false,
-        "x": 560,
-        "y": 660,
+        "x": 780,
+        "y": 500,
         "wires": [
-            [
-                "64f12a1baa9d517c"
-            ]
+            []
         ]
     },
     {
         "id": "967b7db3a6dfa128",
         "type": "change",
         "z": "2bc73d300e2bc595",
-        "name": "UI: running",
+        "name": "UI: scanning",
         "rules": [
             {
                 "t": "set",
-                "p": "payload",
-                "pt": "msg",
-                "to": "{\"groups\":{\"show\":[\"Running\"]}}",
-                "tot": "json"
+                "p": "scanning",
+                "pt": "flow",
+                "to": "true",
+                "tot": "bool"
             }
         ],
         "action": "",
@@ -1089,12 +1057,10 @@
         "from": "",
         "to": "",
         "reg": false,
-        "x": 550,
-        "y": 600,
+        "x": 770,
+        "y": 460,
         "wires": [
-            [
-                "64f12a1baa9d517c"
-            ]
+            []
         ]
     },
     {
@@ -1114,8 +1080,8 @@
         "drop": false,
         "allowrate": false,
         "outputs": 1,
-        "x": 330,
-        "y": 600,
+        "x": 370,
+        "y": 360,
         "wires": [
             [
                 "967b7db3a6dfa128"
@@ -1126,10 +1092,10 @@
         "id": "9c669be52064d23b",
         "type": "comment",
         "z": "2bc73d300e2bc595",
-        "name": "show/hide UI groups",
+        "name": "show/hide UI elements",
         "info": "",
-        "x": 810,
-        "y": 620,
+        "x": 800,
+        "y": 420,
         "wires": []
     },
     {
