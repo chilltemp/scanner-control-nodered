@@ -452,10 +452,11 @@
         "reduceInitType": "",
         "reduceFixup": "",
         "x": 810,
-        "y": 140,
+        "y": 120,
         "wires": [
             [
-                "22db1ae3f449818f"
+                "22db1ae3f449818f",
+                "50788d94d7c921d6"
             ]
         ]
     },
