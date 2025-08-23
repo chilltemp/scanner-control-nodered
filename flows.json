@@ -115,11 +115,11 @@
         "upload": false,
         "skipBodyParsing": false,
         "swaggerDoc": "",
-        "x": 130,
-        "y": 400,
+        "x": 110,
+        "y": 360,
         "wires": [
             [
-                "caaa6776e77854ce"
+                "4212e0408ca67d7a"
             ]
         ]
     },
@@ -216,11 +216,11 @@
         "enablePointerup": false,
         "pointerupPayload": "",
         "pointerupPayloadType": "str",
-        "x": 150,
-        "y": 460,
+        "x": 90,
+        "y": 400,
         "wires": [
             [
-                "caaa6776e77854ce"
+                "4212e0408ca67d7a"
             ]
         ]
     },
@@ -547,6 +547,61 @@
         "wires": [
             [
                 "1e59d82eac448177"
+            ]
+        ]
+    },
+    {
+        "id": "4212e0408ca67d7a",
+        "type": "file in",
+        "z": "4656208e10c3fbf9",
+        "name": "",
+        "filename": "/home/pi/scan-config.json",
+        "filenameType": "str",
+        "format": "utf8",
+        "chunk": false,
+        "sendError": false,
+        "encoding": "none",
+        "allProps": false,
+        "x": 160,
+        "y": 520,
+        "wires": [
+            [
+                "a30fab1ef5985631"
+            ]
+        ]
+    },
+    {
+        "id": "a30fab1ef5985631",
+        "type": "json",
+        "z": "4656208e10c3fbf9",
+        "name": "",
+        "property": "payload",
+        "action": "obj",
+        "pretty": false,
+        "x": 90,
+        "y": 580,
+        "wires": [
+            [
+                "7187c6074f6aedac"
+            ]
+        ]
+    },
+    {
+        "id": "7187c6074f6aedac",
+        "type": "template",
+        "z": "4656208e10c3fbf9",
+        "name": "",
+        "field": "payload",
+        "fieldType": "msg",
+        "format": "handlebars",
+        "syntax": "mustache",
+        "template": "/home/pi/sane-scan-pdf/scan \n-d -r {{payload.dpi}} -v -m {{payload.mode}} --skip-empty-pages -o /home/pi/scans/scan-$now.pdf",
+        "output": "str",
+        "x": 300,
+        "y": 600,
+        "wires": [
+            [
+                "dcb176c77603e90e"
             ]
         ]
     }
