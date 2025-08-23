@@ -595,7 +595,7 @@
         "fieldType": "msg",
         "format": "handlebars",
         "syntax": "mustache",
-        "template": "/home/pi/sane-scan-pdf/scan \n-d -r {{payload.dpi}} -v -m {{payload.mode}} --skip-empty-pages -o /home/pi/scans/scan-$now.pdf",
+        "template": "/home/pi/sane-scan-pdf/scan \n{{#duplex}}-d{{/duplex}} -r {{payload.dpi}} -v -m {{payload.mode}} --skip-empty-pages -o /home/pi/scans/scan-$now.pdf",
         "output": "str",
         "x": 300,
         "y": 600,
