@@ -282,7 +282,7 @@
         "createDir": false,
         "overwriteFile": "true",
         "encoding": "none",
-        "x": 880,
+        "x": 860,
         "y": 100,
         "wires": [
             []
@@ -317,7 +317,7 @@
         "addname": "topic",
         "property": "payload",
         "x": 110,
-        "y": 240,
+        "y": 220,
         "wires": [
             [
                 "2d543062f8276c94"
@@ -1003,7 +1003,7 @@
         "id": "4d2b2b2ef29e9242",
         "type": "change",
         "z": "2bc73d300e2bc595",
-        "name": "UI: not scanning",
+        "name": "UI: hide scanning",
         "rules": [
             {
                 "t": "set",
@@ -1025,7 +1025,7 @@
         "from": "",
         "to": "",
         "reg": false,
-        "x": 780,
+        "x": 790,
         "y": 500,
         "wires": [
             [
@@ -1037,7 +1037,7 @@
         "id": "967b7db3a6dfa128",
         "type": "change",
         "z": "2bc73d300e2bc595",
-        "name": "UI: scanning",
+        "name": "UI: show scanning",
         "rules": [
             {
                 "t": "set",
@@ -1059,7 +1059,7 @@
         "from": "",
         "to": "",
         "reg": false,
-        "x": 770,
+        "x": 790,
         "y": 460,
         "wires": [
             [
@@ -1091,16 +1091,6 @@
                 "967b7db3a6dfa128"
             ]
         ]
-    },
-    {
-        "id": "9c669be52064d23b",
-        "type": "comment",
-        "z": "2bc73d300e2bc595",
-        "name": "show/hide UI elements",
-        "info": "",
-        "x": 800,
-        "y": 420,
-        "wires": []
     },
     {
         "id": "c68c8ec1825a213e",
@@ -1149,6 +1139,16 @@
         "wires": [
             []
         ]
+    },
+    {
+        "id": "a3f8dec8f682afb7",
+        "type": "comment",
+        "z": "2bc73d300e2bc595",
+        "name": "Status on Scan tab",
+        "info": "",
+        "x": 790,
+        "y": 420,
+        "wires": []
     },
     {
         "id": "bbb707e6d14665cb",
