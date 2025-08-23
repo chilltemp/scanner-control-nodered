@@ -293,7 +293,7 @@
         "topic": "topic",
         "topicType": "msg",
         "x": 530,
-        "y": 60,
+        "y": 40,
         "wires": [
             [
                 "1e59d82eac448177"
@@ -404,8 +404,8 @@
         "resendOnRefresh": true,
         "templateScope": "local",
         "className": "",
-        "x": 950,
-        "y": 120,
+        "x": 930,
+        "y": 280,
         "wires": [
             []
         ]
@@ -451,8 +451,8 @@
         "reduceInit": "",
         "reduceInitType": "",
         "reduceFixup": "",
-        "x": 810,
-        "y": 120,
+        "x": 770,
+        "y": 280,
         "wires": [
             [
                 "22db1ae3f449818f",
@@ -479,12 +479,17 @@
                 "vt": "str"
             },
             {
+                "t": "eq",
+                "v": "duplex",
+                "vt": "str"
+            },
+            {
                 "t": "else"
             }
         ],
         "checkall": "true",
         "repair": false,
-        "outputs": 3,
+        "outputs": 4,
         "x": 350,
         "y": 160,
         "wires": [
@@ -493,6 +498,9 @@
             ],
             [
                 "972f22d761666ff4"
+            ],
+            [
+                "3af106e2c088f3ce"
             ],
             [
                 "1e59d82eac448177"
@@ -539,7 +547,47 @@
         "topic": "topic",
         "topicType": "msg",
         "x": 530,
-        "y": 120,
+        "y": 100,
+        "wires": [
+            [
+                "1e59d82eac448177"
+            ]
+        ]
+    },
+    {
+        "id": "3af106e2c088f3ce",
+        "type": "ui-button-group",
+        "z": "4656208e10c3fbf9",
+        "name": "Duplex",
+        "group": "a1cff9d3d114b291",
+        "order": 4,
+        "width": "0",
+        "height": "0",
+        "label": "",
+        "className": "",
+        "rounded": false,
+        "useThemeColors": true,
+        "passthru": true,
+        "options": [
+            {
+                "label": "Single",
+                "icon": "note",
+                "value": "false",
+                "valueType": "bool",
+                "color": "#009933"
+            },
+            {
+                "label": "Duplex",
+                "icon": "note-multiple",
+                "value": "true",
+                "valueType": "bool",
+                "color": "#ff6666"
+            }
+        ],
+        "topic": "topic",
+        "topicType": "msg",
+        "x": 540,
+        "y": 160,
         "wires": [
             [
                 "1e59d82eac448177"
