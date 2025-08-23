@@ -642,8 +642,8 @@
         "id": "f4feec9f528ca4fa",
         "type": "ui-switch",
         "z": "4656208e10c3fbf9",
-        "name": "Remove blank",
-        "label": "switch",
+        "name": "blanks",
+        "label": "skip blanks",
         "group": "a1cff9d3d114b291",
         "order": 4,
         "width": "3",
@@ -664,7 +664,7 @@
         "offvalueType": "bool",
         "officon": "",
         "offcolor": "",
-        "x": 320,
+        "x": 350,
         "y": 320,
         "wires": [
             []
