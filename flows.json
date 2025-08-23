@@ -186,6 +186,20 @@
         "groupType": "default"
     },
     {
+        "id": "ca95cd6bbcddcdd9",
+        "type": "ui-group",
+        "name": "Running",
+        "page": "03f5eaf267a5572f",
+        "width": 6,
+        "height": 1,
+        "order": 3,
+        "showTitle": false,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
         "id": "56c15d5d46564d81",
         "type": "ui-button-group",
         "z": "4656208e10c3fbf9",
@@ -602,7 +616,8 @@
         "wires": [
             [
                 "4212e0408ca67d7a",
-                "fa655689155eb81a"
+                "fa655689155eb81a",
+                "5cbd10c94032d1d0"
             ]
         ]
     },
@@ -614,7 +629,7 @@
         "statusCode": "200",
         "headers": {},
         "x": 760,
-        "y": 80,
+        "y": 360,
         "wires": []
     },
     {
@@ -664,7 +679,7 @@
         "templateScope": "local",
         "className": "",
         "x": 920,
-        "y": 260,
+        "y": 220,
         "wires": [
             []
         ]
@@ -781,7 +796,7 @@
         "templateScope": "local",
         "className": "",
         "x": 780,
-        "y": 160,
+        "y": 120,
         "wires": [
             []
         ]
@@ -818,7 +833,8 @@
             [
                 "92d0d5d5230e23fc",
                 "2db357398d41178c",
-                "64b1af775fe9952f"
+                "64b1af775fe9952f",
+                "4d2b2b2ef29e9242"
             ]
         ]
     },
@@ -835,7 +851,7 @@
         "finalize": "",
         "libs": [],
         "x": 770,
-        "y": 260,
+        "y": 220,
         "wires": [
             [
                 "dcb176c77603e90e"
@@ -851,7 +867,7 @@
         "action": "",
         "pretty": false,
         "x": 750,
-        "y": 40,
+        "y": 320,
         "wires": [
             [
                 "081641ec80046ca1"
@@ -877,7 +893,7 @@
         "className": "",
         "name": "",
         "x": 910,
-        "y": 40,
+        "y": 320,
         "wires": [
             []
         ]
@@ -890,7 +906,7 @@
         "page": "",
         "ui": "",
         "name": "Images",
-        "order": 2,
+        "order": 1,
         "width": 0,
         "height": 0,
         "head": "",
@@ -900,8 +916,8 @@
         "resendOnRefresh": true,
         "templateScope": "local",
         "className": "",
-        "x": 760,
-        "y": 520,
+        "x": 780,
+        "y": 540,
         "wires": [
             []
         ]
@@ -916,7 +932,7 @@
         "upload": false,
         "skipBodyParsing": false,
         "swaggerDoc": "",
-        "x": 140,
+        "x": 120,
         "y": 540,
         "wires": [
             [
@@ -932,8 +948,8 @@
         "name": "HTTP 200",
         "statusCode": "200",
         "headers": {},
-        "x": 320,
-        "y": 580,
+        "x": 340,
+        "y": 520,
         "wires": []
     },
     {
@@ -948,8 +964,8 @@
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 550,
-        "y": 520,
+        "x": 570,
+        "y": 540,
         "wires": [
             [
                 "dbcc45d2c875a6dc"
@@ -963,8 +979,8 @@
         "name": "",
         "ui": "baf8eb39206e7573",
         "events": "all",
-        "x": 920,
-        "y": 380,
+        "x": 780,
+        "y": 660,
         "wires": [
             []
         ]
@@ -973,18 +989,147 @@
         "id": "dcd3086e87d6f43c",
         "type": "ui-markdown",
         "z": "2bc73d300e2bc595",
-        "group": "a7febb7f0b4a40fd",
+        "group": "ca95cd6bbcddcdd9",
         "name": "Scanning Label",
-        "order": 0,
+        "order": 1,
         "width": 0,
         "height": 0,
         "content": "# Scanning...",
         "className": "",
-        "x": 640,
-        "y": 580,
+        "x": 140,
+        "y": 700,
         "wires": [
             []
         ]
+    },
+    {
+        "id": "3e9984908c6203fb",
+        "type": "comment",
+        "z": "2bc73d300e2bc595",
+        "name": "cli args on Admin tab",
+        "info": "",
+        "x": 800,
+        "y": 80,
+        "wires": []
+    },
+    {
+        "id": "19470d7d90e560d4",
+        "type": "comment",
+        "z": "2bc73d300e2bc595",
+        "name": "cli output on Admin tab",
+        "info": "",
+        "x": 800,
+        "y": 180,
+        "wires": []
+    },
+    {
+        "id": "d20046e6de0f0d75",
+        "type": "comment",
+        "z": "2bc73d300e2bc595",
+        "name": "done toast and http res",
+        "info": "",
+        "x": 800,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "08ce8f236e74d081",
+        "type": "comment",
+        "z": "2bc73d300e2bc595",
+        "name": "images on Scan tab",
+        "info": "",
+        "x": 810,
+        "y": 500,
+        "wires": []
+    },
+    {
+        "id": "4d2b2b2ef29e9242",
+        "type": "change",
+        "z": "2bc73d300e2bc595",
+        "name": "UI: not running",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "{\"groups\":{\"hide\":[\"Running\"]}}",
+                "tot": "json"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 560,
+        "y": 660,
+        "wires": [
+            [
+                "64f12a1baa9d517c"
+            ]
+        ]
+    },
+    {
+        "id": "967b7db3a6dfa128",
+        "type": "change",
+        "z": "2bc73d300e2bc595",
+        "name": "UI: running",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "{\"groups\":{\"show\":[\"Running\"]}}",
+                "tot": "json"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 550,
+        "y": 600,
+        "wires": [
+            [
+                "64f12a1baa9d517c"
+            ]
+        ]
+    },
+    {
+        "id": "5cbd10c94032d1d0",
+        "type": "delay",
+        "z": "2bc73d300e2bc595",
+        "name": "",
+        "pauseType": "delay",
+        "timeout": "100",
+        "timeoutUnits": "milliseconds",
+        "rate": "1",
+        "nbRateUnits": "1",
+        "rateUnits": "second",
+        "randomFirst": "1",
+        "randomLast": "5",
+        "randomUnits": "seconds",
+        "drop": false,
+        "allowrate": false,
+        "outputs": 1,
+        "x": 330,
+        "y": 600,
+        "wires": [
+            [
+                "967b7db3a6dfa128"
+            ]
+        ]
+    },
+    {
+        "id": "9c669be52064d23b",
+        "type": "comment",
+        "z": "2bc73d300e2bc595",
+        "name": "show/hide UI groups",
+        "info": "",
+        "x": 810,
+        "y": 620,
+        "wires": []
     },
     {
         "id": "bbb707e6d14665cb",
