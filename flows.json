@@ -646,7 +646,7 @@
         "label": "skip blanks",
         "group": "a1cff9d3d114b291",
         "order": 4,
-        "width": "3",
+        "width": "2",
         "height": "1",
         "passthru": true,
         "decouple": false,
