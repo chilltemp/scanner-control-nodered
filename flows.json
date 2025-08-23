@@ -70,17 +70,12 @@
                 "name": "Small Desktop",
                 "px": "768",
                 "cols": "9"
-            },
-            {
-                "name": "Desktop",
-                "px": "1024",
-                "cols": "12"
             }
         ],
         "order": 1,
         "className": "",
-        "visible": true,
-        "disabled": false
+        "visible": "true",
+        "disabled": "false"
     },
     {
         "id": "a7febb7f0b4a40fd",
