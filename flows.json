@@ -290,8 +290,8 @@
                 "color": "#999999"
             }
         ],
-        "topic": "mode",
-        "topicType": "flow",
+        "topic": "payload.mode",
+        "topicType": "msg",
         "x": 450,
         "y": 540,
         "wires": [
