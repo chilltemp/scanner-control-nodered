@@ -700,7 +700,7 @@
         "fieldType": "msg",
         "format": "handlebars",
         "syntax": "mustache",
-        "template": "{{#payload.duplex}}-d{{/payload.duplex}} -r {{payload.dpi}} -v -m {{payload.mode}} {{#payload.skipBlank}}--skip-empty-pages --white-threshold {{payload.whiteThreshold}}{{/payload.skipBlank}} -o /home/pi/scans/scan-{{payload.time}}.pdf",
+        "template": "-v {{#payload.duplex}}-d{{/payload.duplex}} -r {{payload.dpi}} -v -m {{payload.mode}} {{#payload.skipBlank}}--skip-empty-pages --white-threshold {{payload.whiteThreshold}}{{/payload.skipBlank}} -o /home/pi/scans/scan-{{payload.time}}.pdf",
         "output": "str",
         "x": 530,
         "y": 100,
