@@ -957,28 +957,6 @@
         ]
     },
     {
-        "id": "8436aed7b44bbf8f",
-        "type": "ui-text",
-        "z": "2bc73d300e2bc595",
-        "group": "a7febb7f0b4a40fd",
-        "order": 1,
-        "width": 0,
-        "height": 0,
-        "name": "Status",
-        "label": "",
-        "format": "{{msg.payload}}",
-        "layout": "row-spread",
-        "style": true,
-        "font": "",
-        "fontSize": "24",
-        "color": "#717171",
-        "wrapText": false,
-        "className": "",
-        "x": 770,
-        "y": 620,
-        "wires": []
-    },
-    {
         "id": "64f12a1baa9d517c",
         "type": "ui-control",
         "z": "2bc73d300e2bc595",
