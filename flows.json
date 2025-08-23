@@ -897,7 +897,7 @@
         "width": 0,
         "height": 0,
         "head": "",
-        "format": "<template>\n    <img src=\"/static/test.png\" />\n</template>\n\n<style>\n    /* define any styles here - supports raw CSS */\n    .my-class {\n        color: red;\n    }\n</style>",
+        "format": "<template>\n    <img class=\"page-image\" src=\"/static/test.png\" />\n</template>\n\n<style>\n    .page-image {\n        max-width: 300px;\n    }\n</style>",
         "storeOutMessages": true,
         "passthru": true,
         "resendOnRefresh": true,
