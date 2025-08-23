@@ -36,7 +36,7 @@
         ],
         "showPathInSidebar": false,
         "headerContent": "page",
-        "navigationStyle": "default",
+        "navigationStyle": "icon",
         "titleBarStyle": "default",
         "showReconnectNotification": true,
         "notificationDisplayTime": 1,
@@ -90,7 +90,7 @@
         ],
         "order": 1,
         "className": "",
-        "visible": true,
+        "visible": "true",
         "disabled": "false"
     },
     {
@@ -127,7 +127,7 @@
         "name": "Admin",
         "ui": "baf8eb39206e7573",
         "path": "/admin",
-        "icon": "home",
+        "icon": "cog",
         "layout": "grid",
         "theme": "6e760b3c54ea7f3c",
         "breakpoints": [
