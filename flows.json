@@ -629,8 +629,8 @@
         "winHide": false,
         "oldrc": false,
         "name": "scan",
-        "x": 370,
-        "y": 180,
+        "x": 390,
+        "y": 280,
         "wires": [
             [
                 "2db357398d41178c"
@@ -697,8 +697,8 @@
         "property": "payload",
         "action": "obj",
         "pretty": false,
-        "x": 570,
-        "y": 40,
+        "x": 390,
+        "y": 100,
         "wires": [
             [
                 "e333cb39827eae9c"
@@ -716,8 +716,8 @@
         "syntax": "mustache",
         "template": "{{#payload.duplex}}-d{{/payload.duplex}} -r {{payload.dpi}} -v -m {{payload.mode}} {{#payload.skipBlank}}--skip-empty-pages --white-threshold {{payload.whiteThreshold}}{{/payload.skipBlank}} -o /home/pi/scans/scan-{{payload.time}}.pdf",
         "output": "str",
-        "x": 530,
-        "y": 100,
+        "x": 390,
+        "y": 220,
         "wires": [
             [
                 "92d0d5d5230e23fc",
@@ -738,7 +738,7 @@
         "finalize": "",
         "libs": [],
         "x": 380,
-        "y": 100,
+        "y": 160,
         "wires": [
             [
                 "7187c6074f6aedac"
@@ -812,8 +812,8 @@
         "from": "",
         "to": "",
         "reg": false,
-        "x": 410,
-        "y": 440,
+        "x": 330,
+        "y": 420,
         "wires": [
             [
                 "92d0d5d5230e23fc",
@@ -890,7 +890,7 @@
         "page": "",
         "ui": "",
         "name": "Images",
-        "order": 1,
+        "order": 2,
         "width": 0,
         "height": 0,
         "head": "",
@@ -957,28 +957,11 @@
         ]
     },
     {
-        "id": "06527307f28ed7c9",
-        "type": "status",
-        "z": "2bc73d300e2bc595",
-        "name": "",
-        "scope": [
-            "caaa6776e77854ce"
-        ],
-        "x": 580,
-        "y": 620,
-        "wires": [
-            [
-                "8436aed7b44bbf8f",
-                "8167c576f6103526"
-            ]
-        ]
-    },
-    {
         "id": "8436aed7b44bbf8f",
         "type": "ui-text",
         "z": "2bc73d300e2bc595",
         "group": "a7febb7f0b4a40fd",
-        "order": 0,
+        "order": 1,
         "width": 0,
         "height": 0,
         "name": "Status",
@@ -996,21 +979,34 @@
         "wires": []
     },
     {
-        "id": "8167c576f6103526",
-        "type": "debug",
+        "id": "64f12a1baa9d517c",
+        "type": "ui-control",
         "z": "2bc73d300e2bc595",
-        "name": "debug 1",
-        "active": true,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "status",
-        "targetType": "msg",
-        "statusVal": "",
-        "statusType": "auto",
-        "x": 780,
-        "y": 680,
-        "wires": []
+        "name": "",
+        "ui": "baf8eb39206e7573",
+        "events": "all",
+        "x": 920,
+        "y": 380,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "dcd3086e87d6f43c",
+        "type": "ui-markdown",
+        "z": "2bc73d300e2bc595",
+        "group": "a7febb7f0b4a40fd",
+        "name": "Scanning Label",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "content": "# Scanning...",
+        "className": "",
+        "x": 640,
+        "y": 580,
+        "wires": [
+            []
+        ]
     },
     {
         "id": "bbb707e6d14665cb",
