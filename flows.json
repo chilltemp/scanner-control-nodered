@@ -270,14 +270,14 @@
         "options": [
             {
                 "label": "B/W",
-                "icon": "text",
+                "icon": "format-text",
                 "value": "Lineart",
                 "valueType": "str",
                 "color": "#009933"
             },
             {
                 "label": "Color",
-                "icon": "pallet",
+                "icon": "palette",
                 "value": "Color",
                 "valueType": "str",
                 "color": "#999999"
