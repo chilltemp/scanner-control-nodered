@@ -290,7 +290,7 @@
                 "color": "#999999"
             }
         ],
-        "topic": "payload.mode",
+        "topic": "topic",
         "topicType": "msg",
         "x": 530,
         "y": 580,
@@ -368,7 +368,7 @@
         "y": 600,
         "wires": [
             [
-                "bcdf4c9509981eff"
+                "052a3d82ed134d0e"
             ]
         ]
     },
@@ -479,7 +479,9 @@
         "x": 710,
         "y": 600,
         "wires": [
-            []
+            [
+                "bcdf4c9509981eff"
+            ]
         ]
     },
     {
