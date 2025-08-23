@@ -273,11 +273,12 @@
         "reduceInit": "",
         "reduceInitType": "",
         "reduceFixup": "",
-        "x": 770,
-        "y": 260,
+        "x": 830,
+        "y": 320,
         "wires": [
             [
-                "50788d94d7c921d6"
+                "50788d94d7c921d6",
+                "c7a7cb0dfd66a8ae"
             ]
         ]
     },
@@ -501,6 +502,20 @@
         ]
     },
     {
+        "id": "c7a7cb0dfd66a8ae",
+        "type": "link out",
+        "z": "4656208e10c3fbf9",
+        "name": "clear output",
+        "mode": "link",
+        "links": [
+            "7a57c2bcdc0d73cd"
+        ],
+        "x": 880,
+        "y": 400,
+        "wires": [],
+        "l": true
+    },
+    {
         "id": "721cd46ac37beeda",
         "type": "http in",
         "z": "2bc73d300e2bc595",
@@ -514,7 +529,8 @@
         "y": 80,
         "wires": [
             [
-                "4212e0408ca67d7a"
+                "4212e0408ca67d7a",
+                "fa655689155eb81a"
             ]
         ]
     },
@@ -564,7 +580,7 @@
         "page": "",
         "ui": "",
         "name": "",
-        "order": 1,
+        "order": 2,
         "width": 0,
         "height": 0,
         "head": "",
@@ -574,7 +590,7 @@
         "resendOnRefresh": true,
         "templateScope": "local",
         "className": "",
-        "x": 780,
+        "x": 800,
         "y": 40,
         "wires": [
             []
@@ -655,8 +671,8 @@
         "y": 240,
         "wires": [
             [
-                "dcb176c77603e90e",
-                "514d76cf3ae89be9"
+                "92d0d5d5230e23fc",
+                "caaa6776e77854ce"
             ]
         ]
     },
@@ -677,6 +693,75 @@
         "wires": [
             [
                 "7187c6074f6aedac"
+            ]
+        ]
+    },
+    {
+        "id": "7a57c2bcdc0d73cd",
+        "type": "link in",
+        "z": "2bc73d300e2bc595",
+        "name": "clear output",
+        "links": [
+            "c7a7cb0dfd66a8ae"
+        ],
+        "x": 130,
+        "y": 420,
+        "wires": [
+            [
+                "fa655689155eb81a"
+            ]
+        ],
+        "l": true
+    },
+    {
+        "id": "92d0d5d5230e23fc",
+        "type": "ui-template",
+        "z": "2bc73d300e2bc595",
+        "group": "a7febb7f0b4a40fd",
+        "page": "",
+        "ui": "",
+        "name": "show command",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "head": "",
+        "format": "<template>\n    <pre>\n{{msg.payload}}\n    </pre>\n</template>\n",
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 800,
+        "y": 220,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "fa655689155eb81a",
+        "type": "change",
+        "z": "2bc73d300e2bc595",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 420,
+        "y": 440,
+        "wires": [
+            [
+                "92d0d5d5230e23fc",
+                "dcb176c77603e90e"
             ]
         ]
     }
