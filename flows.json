@@ -129,7 +129,7 @@
         "id": "caaa6776e77854ce",
         "type": "exec",
         "z": "4656208e10c3fbf9",
-        "command": "",
+        "command": "ping -c 5 google.com",
         "addpay": "payload",
         "append": "",
         "useSpawn": "true",
@@ -137,7 +137,7 @@
         "winHide": false,
         "oldrc": false,
         "name": "",
-        "x": 290,
+        "x": 340,
         "y": 200,
         "wires": [
             [
