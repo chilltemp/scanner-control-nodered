@@ -130,7 +130,7 @@
         "type": "exec",
         "z": "4656208e10c3fbf9",
         "command": "ping -c 5 google.com",
-        "addpay": "payload",
+        "addpay": "",
         "append": "",
         "useSpawn": "true",
         "timer": "",
