@@ -922,5 +922,64 @@
             [],
             []
         ]
+    },
+    {
+        "id": "25a2ebcffbfa47b2",
+        "type": "ui-button",
+        "z": "ea50da200273804f",
+        "group": "231ab4507cf64ab9",
+        "name": "Reboot",
+        "label": "Restart",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "reload",
+        "iconPosition": "left",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 180,
+        "y": 200,
+        "wires": [
+            [
+                "61aed2d9a05688c4"
+            ]
+        ]
+    },
+    {
+        "id": "61aed2d9a05688c4",
+        "type": "exec",
+        "z": "ea50da200273804f",
+        "command": "sudo poweroff --reboot --no-wall",
+        "addpay": "",
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "winHide": false,
+        "oldrc": false,
+        "name": "",
+        "x": 520,
+        "y": 200,
+        "wires": [
+            [],
+            [],
+            []
+        ]
     }
 ]
