@@ -627,11 +627,11 @@
         "type": "ui-slider",
         "z": "4656208e10c3fbf9",
         "group": "a1cff9d3d114b291",
-        "name": "",
+        "name": "white threshold",
         "label": "",
         "tooltip": "",
         "order": 5,
-        "width": "5",
+        "width": "4",
         "height": "1",
         "passthru": true,
         "outs": "end",
@@ -649,7 +649,7 @@
         "colorTrack": "",
         "colorThumb": "",
         "showTextField": true,
-        "x": 510,
+        "x": 540,
         "y": 280,
         "wires": [
             [
