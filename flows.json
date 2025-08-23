@@ -839,7 +839,7 @@
         "useparts": false,
         "accumulate": false,
         "timeout": "",
-        "count": "",
+        "count": "1",
         "reduceRight": false,
         "reduceExp": "",
         "reduceInit": "",
