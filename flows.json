@@ -919,8 +919,8 @@
         "y": 540,
         "wires": [
             [
-                "dbcc45d2c875a6dc",
-                "679bdae193a09e84"
+                "679bdae193a09e84",
+                "64b1af775fe9952f"
             ]
         ]
     },
@@ -934,6 +934,26 @@
         "x": 320,
         "y": 580,
         "wires": []
+    },
+    {
+        "id": "64b1af775fe9952f",
+        "type": "function",
+        "z": "2bc73d300e2bc595",
+        "name": "Aggregate images",
+        "func": "node.warn(msg);\n\nif(!flow.imageList) {\n    flow.imageList = [];\n}\n\nif(msg.clear) {\n    flow.imageList = [];\n    msg.complete = false;\n} else if(!!msg.payload && !!msg.payload.image) {\n    flow.imageList = flow.imageList.push(msg.payload);\n    msg.complete = false;\n} else if(!!msg.payload && msg.payload.code === 0) {\n    msg.complete = true;\n    node.warn(\"Marked complete\")\n}\n\nmsg.payload = flow.imageList;\n\n// node.warn(msg);\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 550,
+        "y": 520,
+        "wires": [
+            [
+                "dbcc45d2c875a6dc"
+            ]
+        ]
     },
     {
         "id": "bbb707e6d14665cb",
