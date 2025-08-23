@@ -633,12 +633,10 @@
         "y": 180,
         "wires": [
             [
-                "2db357398d41178c",
-                "1f5f9bd9b01056c5"
+                "2db357398d41178c"
             ],
             [
-                "2db357398d41178c",
-                "1f5f9bd9b01056c5"
+                "2db357398d41178c"
             ],
             [
                 "514d76cf3ae89be9",
@@ -655,11 +653,11 @@
         "page": "",
         "ui": "",
         "name": "Full log",
-        "order": 1,
+        "order": 2,
         "width": 0,
         "height": 0,
         "head": "",
-        "format": "<template>\n    <pre style=\"white-space: pre-wrap;\">{{msg.payload}}</pre>\n</template>\n<script>\n    export default {\n        watch: {\n            msg: function () {\n                const msg = JSON.parse(JSON.stringify(this.msg));;\n                // console.log(\"watch:\", msg);\n                if(msg.complete) {\n                    console.log(\"watch: TOP\");\n                    setTimeout(() => window.scrollTo(0, 0), 2000);\n                } else {\n                    console.log(\"watch: BOTTOM\");\n                    window.scrollTo(0, document.body.scrollHeight + 100);\n                }\n                \n            }\n        },\n    }\n</script>\n",
+        "format": "<template>\n    <pre style=\"white-space: pre-wrap;\">{{msg.payload}}</pre>\n</template>\n<script>\n    export default {\n        watch: {\n            msg: function () {\n                const msg = JSON.parse(JSON.stringify(this.msg));;\n                // console.log(\"watch:\", msg);\n                if(msg.complete) {\n                    console.log(\"watch: TOP\");\n                    setTimeout(() => window.scrollTo(0, 0), 3000);\n                } else {\n                    console.log(\"watch: BOTTOM\");\n                    window.scrollTo(0, document.body.scrollHeight + 100);\n                }\n                \n            }\n        },\n    }\n</script>\n",
         "storeOutMessages": true,
         "passthru": true,
         "resendOnRefresh": true,
@@ -772,7 +770,7 @@
         "page": "",
         "ui": "",
         "name": "show command",
-        "order": 2,
+        "order": 1,
         "width": 0,
         "height": 0,
         "head": "",
@@ -819,8 +817,7 @@
         "wires": [
             [
                 "92d0d5d5230e23fc",
-                "2db357398d41178c",
-                "1f5f9bd9b01056c5"
+                "2db357398d41178c"
             ]
         ]
     },
@@ -829,7 +826,7 @@
         "type": "function",
         "z": "2bc73d300e2bc595",
         "name": "Aggregate",
-        "func": "node.warn(msg);\n\nif(msg.clear) {\n    flow.messageBuffer = \"\";\n} else if(typeof msg.payload === 'string') {\n    flow.messageBuffer = flow.messageBuffer + msg.payload;\n    msg.complete = false;\n} else if(!!msg.payload && msg.payload.code === 0) {\n    msg.complete = true;\n    node.warn(\"Marked complete\")\n}\n\nmsg.payload = flow.messageBuffer;\n\n// node.warn(msg);\nreturn msg;",
+        "func": "node.warn(msg);\n\nif(msg.clear) {\n    flow.messageBuffer = \"\";\n    msg.complete = false;\n} else if(typeof msg.payload === 'string') {\n    flow.messageBuffer = flow.messageBuffer + msg.payload;\n    msg.complete = false;\n} else if(!!msg.payload && msg.payload.code === 0) {\n    msg.complete = true;\n    node.warn(\"Marked complete\")\n}\n\nmsg.payload = flow.messageBuffer;\n\n// node.warn(msg);\nreturn msg;",
         "outputs": 1,
         "timeout": 0,
         "noerr": 0,
@@ -843,30 +840,6 @@
                 "dcb176c77603e90e",
                 "9ca4d535f6c245d5"
             ]
-        ]
-    },
-    {
-        "id": "1f5f9bd9b01056c5",
-        "type": "ui-template",
-        "z": "2bc73d300e2bc595",
-        "group": "a7febb7f0b4a40fd",
-        "page": "",
-        "ui": "",
-        "name": "Last line",
-        "order": 3,
-        "width": 0,
-        "height": 0,
-        "head": "",
-        "format": "<template>\n    <pre style=\"white-space: pre-wrap;\">{{msg.payload}}</pre>\n</template>\n",
-        "storeOutMessages": true,
-        "passthru": true,
-        "resendOnRefresh": true,
-        "templateScope": "local",
-        "className": "",
-        "x": 760,
-        "y": 220,
-        "wires": [
-            []
         ]
     },
     {
