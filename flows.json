@@ -401,7 +401,7 @@
         "width": 0,
         "height": 0,
         "head": "",
-        "format": "<template>\n    <pre>\n{{msg.payload}}\n    </pre>\n</template>\n",
+        "format": "<template>\n    <pre>\n{{msg}}\n    </pre>\n</template>\n",
         "storeOutMessages": true,
         "passthru": true,
         "resendOnRefresh": true,
