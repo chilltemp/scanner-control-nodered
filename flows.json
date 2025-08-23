@@ -614,7 +614,7 @@
         "statusCode": "200",
         "headers": {},
         "x": 760,
-        "y": 340,
+        "y": 80,
         "wires": []
     },
     {
@@ -642,7 +642,8 @@
             ],
             [
                 "514d76cf3ae89be9",
-                "2db357398d41178c"
+                "2db357398d41178c",
+                "157f04dd344bfb15"
             ]
         ]
     },
@@ -781,8 +782,8 @@
         "resendOnRefresh": true,
         "templateScope": "local",
         "className": "",
-        "x": 800,
-        "y": 120,
+        "x": 780,
+        "y": 160,
         "wires": [
             []
         ]
@@ -828,7 +829,7 @@
         "type": "function",
         "z": "2bc73d300e2bc595",
         "name": "Aggregate",
-        "func": "if(msg.clear) {\n    flow.messageBuffer = \"\";\n} else if(typeof msg.payload === 'string') {\n    flow.messageBuffer = flow.messageBuffer + msg.payload;\n} else if(typeof msg.payload === 'object' && msg.payload.code === 0) {\n    msg.complete = true;\n}\n\nmsg.payload = flow.messageBuffer;\nreturn msg;",
+        "func": "if(msg.clear) {\n    flow.messageBuffer = \"\";\n} else if(typeof msg.payload === 'string') {\n    flow.messageBuffer = flow.messageBuffer + msg.payload;\n} else if(msg.payload?.code === 0) {\n    msg.complete = true;\n}\n\nmsg.payload = flow.messageBuffer;\nreturn msg;",
         "outputs": 1,
         "timeout": 0,
         "noerr": 0,
@@ -861,8 +862,48 @@
         "resendOnRefresh": true,
         "templateScope": "local",
         "className": "",
-        "x": 780,
-        "y": 180,
+        "x": 760,
+        "y": 220,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "157f04dd344bfb15",
+        "type": "json",
+        "z": "2bc73d300e2bc595",
+        "name": "",
+        "property": "payload",
+        "action": "",
+        "pretty": false,
+        "x": 750,
+        "y": 40,
+        "wires": [
+            [
+                "081641ec80046ca1"
+            ]
+        ]
+    },
+    {
+        "id": "081641ec80046ca1",
+        "type": "ui-notification",
+        "z": "2bc73d300e2bc595",
+        "ui": "baf8eb39206e7573",
+        "position": "top right",
+        "colorDefault": true,
+        "color": "#000000",
+        "displayTime": "3",
+        "showCountdown": true,
+        "outputs": 1,
+        "allowDismiss": true,
+        "dismissText": "Close",
+        "allowConfirm": false,
+        "confirmText": "Confirm",
+        "raw": false,
+        "className": "",
+        "name": "",
+        "x": 910,
+        "y": 40,
         "wires": [
             []
         ]
