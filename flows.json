@@ -897,7 +897,7 @@
         "width": 0,
         "height": 0,
         "head": "",
-        "format": "<template>\n    <!-- <img class=\"page-image\" src=\"/static/scan-0001.pdf\" /> -->\n<embed src=\"/static/scan-0001.pdf\" width=\"800px\" height=\"2100px\" />\n</template>\n\n<style>\n    .page-image {\n        max-width: 300px;\n    }\n</style>",
+        "format": "<template>\n    <!-- <img class=\"page-image\" src=\"/static/scan-0001.pdf\" /> -->\n<embed src=\"/static/scan-0001.pdf\" width=\"300px\" height=\"600px\" />\n</template>\n\n<style>\n    .page-image {\n        max-width: 300px;\n    }\n</style>",
         "storeOutMessages": true,
         "passthru": true,
         "resendOnRefresh": true,
