@@ -186,20 +186,6 @@
         "groupType": "default"
     },
     {
-        "id": "ca95cd6bbcddcdd9",
-        "type": "ui-group",
-        "name": "Running",
-        "page": "03f5eaf267a5572f",
-        "width": 6,
-        "height": 1,
-        "order": 3,
-        "showTitle": false,
-        "className": "",
-        "visible": "true",
-        "disabled": "false",
-        "groupType": "default"
-    },
-    {
         "id": "56c15d5d46564d81",
         "type": "ui-button-group",
         "z": "4656208e10c3fbf9",
