@@ -595,7 +595,7 @@
         "fieldType": "msg",
         "format": "handlebars",
         "syntax": "mustache",
-        "template": "/home/pi/sane-scan-pdf/scan \n{{#duplex}}-d{{/duplex}} -r {{payload.dpi}} -v -m {{payload.mode}} --skip-empty-pages -o /home/pi/scans/scan-$now.pdf",
+        "template": "/home/pi/sane-scan-pdf/scan \n{{#duplex}}-d{{/duplex}} -r {{payload.dpi}} -v -m {{payload.mode}} --skip-empty-pages -o /home/pi/scans/scan-$now.pdf\n--white-threshold",
         "output": "str",
         "x": 300,
         "y": 600,
@@ -603,6 +603,71 @@
             [
                 "dcb176c77603e90e"
             ]
+        ]
+    },
+    {
+        "id": "c5e8235d92371afb",
+        "type": "ui-slider",
+        "z": "4656208e10c3fbf9",
+        "group": "a1cff9d3d114b291",
+        "name": "",
+        "label": "slider",
+        "tooltip": "",
+        "order": 5,
+        "width": "6",
+        "height": "1",
+        "passthru": true,
+        "outs": "end",
+        "topic": "topic",
+        "topicType": "msg",
+        "thumbLabel": "true",
+        "showTicks": "always",
+        "min": 0,
+        "max": "100",
+        "step": 1,
+        "className": "",
+        "iconPrepend": "",
+        "iconAppend": "",
+        "color": "",
+        "colorTrack": "",
+        "colorThumb": "",
+        "showTextField": false,
+        "x": 490,
+        "y": 320,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "f4feec9f528ca4fa",
+        "type": "ui-switch",
+        "z": "4656208e10c3fbf9",
+        "name": "Remove blank",
+        "label": "switch",
+        "group": "a1cff9d3d114b291",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "decouple": false,
+        "topic": "topic",
+        "topicType": "msg",
+        "style": "",
+        "className": "",
+        "layout": "row-left-swapped",
+        "clickableArea": "label",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "officon": "",
+        "offcolor": "",
+        "x": 360,
+        "y": 320,
+        "wires": [
+            []
         ]
     }
 ]
