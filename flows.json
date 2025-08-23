@@ -1127,6 +1127,30 @@
         ]
     },
     {
+        "id": "4e7c37cf2402a8bb",
+        "type": "ui-template",
+        "z": "2bc73d300e2bc595",
+        "group": "",
+        "page": "",
+        "ui": "baf8eb39206e7573",
+        "name": "Global css",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "head": "",
+        "format": ".hide {\n    display: none;\n}",
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "site:style",
+        "className": "",
+        "x": 570,
+        "y": 680,
+        "wires": [
+            []
+        ]
+    },
+    {
         "id": "bbb707e6d14665cb",
         "type": "ui-button",
         "z": "ea50da200273804f",
