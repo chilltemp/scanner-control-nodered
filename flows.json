@@ -292,10 +292,12 @@
         ],
         "topic": "payload.mode",
         "topicType": "msg",
-        "x": 450,
-        "y": 540,
+        "x": 530,
+        "y": 580,
         "wires": [
-            []
+            [
+                "1e59d82eac448177"
+            ]
         ]
     },
     {
@@ -348,8 +350,8 @@
         "createDir": false,
         "overwriteFile": "true",
         "encoding": "none",
-        "x": 700,
-        "y": 600,
+        "x": 800,
+        "y": 720,
         "wires": [
             []
         ]
@@ -378,7 +380,7 @@
         "property": "payload",
         "action": "str",
         "pretty": false,
-        "x": 510,
+        "x": 730,
         "y": 660,
         "wires": [
             [
@@ -404,8 +406,8 @@
         "resendOnRefresh": true,
         "templateScope": "local",
         "className": "",
-        "x": 690,
-        "y": 680,
+        "x": 850,
+        "y": 660,
         "wires": [
             []
         ]
@@ -443,13 +445,73 @@
         "arraySplt": 1,
         "arraySpltType": "len",
         "stream": false,
-        "addname": "value",
+        "addname": "topic",
         "property": "payload",
         "x": 230,
         "y": 660,
         "wires": [
             [
+                "2d543062f8276c94"
+            ]
+        ]
+    },
+    {
+        "id": "1e59d82eac448177",
+        "type": "join",
+        "z": "4656208e10c3fbf9",
+        "name": "",
+        "mode": "custom",
+        "build": "object",
+        "property": "payload",
+        "propertyType": "msg",
+        "key": "topic",
+        "joiner": "\\n",
+        "joinerType": "str",
+        "useparts": true,
+        "accumulate": true,
+        "timeout": "",
+        "count": "",
+        "reduceRight": false,
+        "reduceExp": "",
+        "reduceInit": "",
+        "reduceInitType": "",
+        "reduceFixup": "",
+        "x": 710,
+        "y": 600,
+        "wires": [
+            [
                 "bcdf4c9509981eff"
+            ]
+        ]
+    },
+    {
+        "id": "2d543062f8276c94",
+        "type": "switch",
+        "z": "4656208e10c3fbf9",
+        "name": "",
+        "property": "topic",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "mode",
+                "vt": "str"
+            },
+            {
+                "t": "else"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 390,
+        "y": 660,
+        "wires": [
+            [
+                "56c15d5d46564d81"
+            ],
+            [
+                "1e59d82eac448177"
             ]
         ]
     }
