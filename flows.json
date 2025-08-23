@@ -1011,6 +1011,13 @@
                 "pt": "msg",
                 "to": "false",
                 "tot": "bool"
+            },
+            {
+                "t": "set",
+                "p": "class",
+                "pt": "msg",
+                "to": "hide",
+                "tot": "str"
             }
         ],
         "action": "",
@@ -1038,6 +1045,13 @@
                 "pt": "msg",
                 "to": "true",
                 "tot": "bool"
+            },
+            {
+                "t": "set",
+                "p": "class",
+                "pt": "msg",
+                "to": "show",
+                "tot": "str"
             }
         ],
         "action": "",
@@ -1100,7 +1114,7 @@
         "width": 0,
         "height": 0,
         "head": "",
-        "format": "<template>\n<h1 :class=\"!!msg.scanning ? '' : 'hide'\">Scanning...</h1>\n</template>\n\n<style>\n.hide {\n    display: none;\n}\n</style>",
+        "format": "<template>\n<!-- <h1 :class=\"!!msg.scanning ? '' : 'hide'\">Scanning...</h1> -->\n<h1>Scanning...</h1>\n</template>\n\n<style>\n.hide {\n    display: none;\n}\n</style>",
         "storeOutMessages": true,
         "passthru": true,
         "resendOnRefresh": true,
