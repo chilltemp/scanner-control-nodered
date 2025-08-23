@@ -646,8 +646,8 @@
         "label": "switch",
         "group": "a1cff9d3d114b291",
         "order": 4,
-        "width": 0,
-        "height": 0,
+        "width": "3",
+        "height": "1",
         "passthru": true,
         "decouple": false,
         "topic": "topic",
@@ -664,7 +664,7 @@
         "offvalueType": "bool",
         "officon": "",
         "offcolor": "",
-        "x": 360,
+        "x": 320,
         "y": 320,
         "wires": [
             []
