@@ -659,7 +659,7 @@
         "width": 0,
         "height": 0,
         "head": "",
-        "format": "<template>\n    <pre style=\"white-space: pre-wrap;\">{{msg.payload}}</pre>\n</template>\n<script>\n    export default {\n        watch: {\n            msg: function () {\n                if(msg.complete) {\n                    window.scrollTo(0, 0);\n                } else {\n                    window.scrollTo(0, document.body.scrollHeight);\n                }\n                \n            }\n        },\n    }\n</script>\n",
+        "format": "<template>\n    <pre style=\"white-space: pre-wrap;\">{{msg.payload}}</pre>\n</template>\n<script>\n    export default {\n        watch: {\n            msg: function () {\n                if(msg.complete) {\n                    window.scrollTo(0, 0);\n                } else {\n                    window.scrollTo(0, document.body.scrollHeight + 40);\n                }\n                \n            }\n        },\n    }\n</script>\n",
         "storeOutMessages": true,
         "passthru": true,
         "resendOnRefresh": true,
