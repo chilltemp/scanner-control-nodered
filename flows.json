@@ -583,8 +583,8 @@
         "upload": false,
         "skipBodyParsing": false,
         "swaggerDoc": "",
-        "x": 130,
-        "y": 80,
+        "x": 110,
+        "y": 40,
         "wires": [
             [
                 "4212e0408ca67d7a",
@@ -596,10 +596,10 @@
         "id": "514d76cf3ae89be9",
         "type": "http response",
         "z": "2bc73d300e2bc595",
-        "name": "200",
+        "name": "HTTP 200",
         "statusCode": "200",
         "headers": {},
-        "x": 790,
+        "x": 760,
         "y": 80,
         "wires": []
     },
@@ -615,17 +615,16 @@
         "winHide": false,
         "oldrc": false,
         "name": "",
-        "x": 470,
-        "y": 60,
+        "x": 450,
+        "y": 180,
         "wires": [
             [
-                "a6f266cf5a93ae69",
-                "1e6a78a5e683c699",
-                "2db357398d41178c"
+                "2db357398d41178c",
+                "1f5f9bd9b01056c5"
             ],
             [
-                "a6f266cf5a93ae69",
-                "2db357398d41178c"
+                "2db357398d41178c",
+                "1f5f9bd9b01056c5"
             ],
             [
                 "514d76cf3ae89be9",
@@ -640,19 +639,19 @@
         "group": "a7febb7f0b4a40fd",
         "page": "",
         "ui": "",
-        "name": "",
+        "name": "Full log",
         "order": 2,
         "width": 0,
         "height": 0,
         "head": "",
-        "format": "<template>\n    <pre style=\"white-space: pre-wrap;\">\n{{msg.payload}}\n    </pre>\n</template>\n",
+        "format": "<template>\n    <pre style=\"white-space: pre-wrap;\">{{msg.payload}}</pre>\n</template>\n",
         "storeOutMessages": true,
         "passthru": true,
         "resendOnRefresh": true,
         "templateScope": "local",
         "className": "",
-        "x": 780,
-        "y": 420,
+        "x": 920,
+        "y": 260,
         "wires": [
             []
         ]
@@ -675,8 +674,8 @@
         "raw": false,
         "className": "",
         "name": "",
-        "x": 830,
-        "y": 160,
+        "x": 910,
+        "y": 40,
         "wires": [
             []
         ]
@@ -693,8 +692,8 @@
         "sendError": false,
         "encoding": "none",
         "allProps": false,
-        "x": 180,
-        "y": 160,
+        "x": 360,
+        "y": 40,
         "wires": [
             [
                 "a30fab1ef5985631"
@@ -709,8 +708,8 @@
         "property": "payload",
         "action": "obj",
         "pretty": false,
-        "x": 110,
-        "y": 220,
+        "x": 570,
+        "y": 40,
         "wires": [
             [
                 "e333cb39827eae9c"
@@ -728,8 +727,8 @@
         "syntax": "mustache",
         "template": "{{#payload.duplex}}-d{{/payload.duplex}} -r {{payload.dpi}} -v -m {{payload.mode}} {{#payload.skipBlank}}--skip-empty-pages --white-threshold {{payload.whiteThreshold}}{{/payload.skipBlank}} -o /home/pi/scans/scan-{{payload.time}}.pdf",
         "output": "str",
-        "x": 410,
-        "y": 240,
+        "x": 530,
+        "y": 100,
         "wires": [
             [
                 "92d0d5d5230e23fc",
@@ -749,8 +748,8 @@
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 120,
-        "y": 280,
+        "x": 380,
+        "y": 100,
         "wires": [
             [
                 "7187c6074f6aedac"
@@ -792,8 +791,8 @@
         "resendOnRefresh": true,
         "templateScope": "local",
         "className": "",
-        "x": 800,
-        "y": 280,
+        "x": 780,
+        "y": 160,
         "wires": [
             []
         ]
@@ -829,35 +828,9 @@
         "wires": [
             [
                 "92d0d5d5230e23fc",
-                "2db357398d41178c"
+                "2db357398d41178c",
+                "1f5f9bd9b01056c5"
             ]
-        ]
-    },
-    {
-        "id": "a6f266cf5a93ae69",
-        "type": "join",
-        "z": "2bc73d300e2bc595",
-        "name": "",
-        "mode": "custom",
-        "build": "string",
-        "property": "payload",
-        "propertyType": "msg",
-        "key": "topic",
-        "joiner": "\\n",
-        "joinerType": "str",
-        "useparts": false,
-        "accumulate": false,
-        "timeout": "",
-        "count": "1",
-        "reduceRight": false,
-        "reduceExp": "",
-        "reduceInit": "",
-        "reduceInitType": "",
-        "reduceFixup": "",
-        "x": 790,
-        "y": 40,
-        "wires": [
-            []
         ]
     },
     {
@@ -868,45 +841,13 @@
         "property": "payload",
         "action": "",
         "pretty": false,
-        "x": 650,
-        "y": 160,
+        "x": 750,
+        "y": 40,
         "wires": [
             [
                 "081641ec80046ca1"
             ]
         ]
-    },
-    {
-        "id": "1e6a78a5e683c699",
-        "type": "debug",
-        "z": "2bc73d300e2bc595",
-        "name": "debug 1",
-        "active": false,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "false",
-        "statusVal": "",
-        "statusType": "auto",
-        "x": 640,
-        "y": 20,
-        "wires": []
-    },
-    {
-        "id": "0ea987fe6ba51cf4",
-        "type": "debug",
-        "z": "2bc73d300e2bc595",
-        "name": "debug 2",
-        "active": false,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "false",
-        "statusVal": "",
-        "statusType": "auto",
-        "x": 820,
-        "y": 500,
-        "wires": []
     },
     {
         "id": "2db357398d41178c",
@@ -920,13 +861,36 @@
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 790,
-        "y": 360,
+        "x": 770,
+        "y": 260,
         "wires": [
             [
-                "dcb176c77603e90e",
-                "0ea987fe6ba51cf4"
+                "dcb176c77603e90e"
             ]
+        ]
+    },
+    {
+        "id": "1f5f9bd9b01056c5",
+        "type": "ui-template",
+        "z": "2bc73d300e2bc595",
+        "group": "a7febb7f0b4a40fd",
+        "page": "",
+        "ui": "",
+        "name": "Last line",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "head": "",
+        "format": "<template>\n    <pre style=\"white-space: pre-wrap;\">{{msg.payload}}</pre>\n</template>\n",
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 760,
+        "y": 220,
+        "wires": [
+            []
         ]
     },
     {
@@ -937,8 +901,8 @@
         "name": "Shutdown",
         "label": "Shutdown",
         "order": 1,
-        "width": 0,
-        "height": 0,
+        "width": "3",
+        "height": "1",
         "emulateClick": false,
         "tooltip": "",
         "color": "",
@@ -996,8 +960,8 @@
         "name": "Reboot",
         "label": "Restart",
         "order": 2,
-        "width": 0,
-        "height": 0,
+        "width": "3",
+        "height": "1",
         "emulateClick": false,
         "tooltip": "",
         "color": "",
