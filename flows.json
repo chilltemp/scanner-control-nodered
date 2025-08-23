@@ -599,7 +599,7 @@
         "y": 580,
         "wires": [
             [
-                "7187c6074f6aedac"
+                "e333cb39827eae9c"
             ]
         ]
     },
@@ -614,7 +614,7 @@
         "syntax": "mustache",
         "template": "/home/pi/sane-scan-pdf/scan \n{{#payload.duplex}}-d{{/payload.duplex}} -r {{payload.dpi}} -v -m {{payload.mode}} --skip-empty-pages -o /home/pi/scans/scan-$now.pdf\n{{#payload.skipBlank}}--skip-empty-pages --white-threshold {{payload.whiteThreshold}} {{/payload.skipBlank}}",
         "output": "str",
-        "x": 300,
+        "x": 400,
         "y": 600,
         "wires": [
             [
@@ -688,6 +688,26 @@
         "wires": [
             [
                 "1e59d82eac448177"
+            ]
+        ]
+    },
+    {
+        "id": "e333cb39827eae9c",
+        "type": "function",
+        "z": "4656208e10c3fbf9",
+        "name": "date time",
+        "func": "const now = new Date();\n\n// Get date components\nconst year = now.getFullYear();\nconst month = String(now.getMonth() + 1).padStart(2, '0'); // Months are 0-indexed\nconst day = String(now.getDate()).padStart(2, '0');\n\n// Get time components\nconst hours = String(now.getHours()).padStart(2, '0');\nconst minutes = String(now.getMinutes()).padStart(2, '0');\nconst seconds = String(now.getSeconds()).padStart(2, '0');\n\n// Construct the filename\nmsg.payload.time = `${year}${month}${day}_${hours}${minutes}`;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 100,
+        "y": 640,
+        "wires": [
+            [
+                "7187c6074f6aedac"
             ]
         ]
     }
