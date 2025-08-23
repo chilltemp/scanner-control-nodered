@@ -262,7 +262,7 @@
         "order": 2,
         "width": 3,
         "height": 1,
-        "label": "Mode",
+        "label": "",
         "className": "",
         "rounded": false,
         "useThemeColors": true,
