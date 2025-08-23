@@ -620,10 +620,12 @@
         "wires": [
             [
                 "a6f266cf5a93ae69",
-                "1e6a78a5e683c699"
+                "1e6a78a5e683c699",
+                "2db357398d41178c"
             ],
             [
-                "a6f266cf5a93ae69"
+                "a6f266cf5a93ae69",
+                "2db357398d41178c"
             ],
             [
                 "514d76cf3ae89be9",
@@ -650,7 +652,7 @@
         "templateScope": "local",
         "className": "",
         "x": 780,
-        "y": 320,
+        "y": 420,
         "wires": [
             []
         ]
@@ -800,7 +802,7 @@
         "id": "fa655689155eb81a",
         "type": "change",
         "z": "2bc73d300e2bc595",
-        "name": "",
+        "name": "Clear output",
         "rules": [
             {
                 "t": "set",
@@ -808,6 +810,13 @@
                 "pt": "msg",
                 "to": "",
                 "tot": "str"
+            },
+            {
+                "t": "set",
+                "p": "clear",
+                "pt": "msg",
+                "to": "true",
+                "tot": "bool"
             }
         ],
         "action": "",
@@ -815,12 +824,12 @@
         "from": "",
         "to": "",
         "reg": false,
-        "x": 420,
+        "x": 410,
         "y": 440,
         "wires": [
             [
                 "92d0d5d5230e23fc",
-                "dcb176c77603e90e"
+                "2db357398d41178c"
             ]
         ]
     },
@@ -849,7 +858,6 @@
         "y": 40,
         "wires": [
             [
-                "dcb176c77603e90e",
                 "0ea987fe6ba51cf4"
             ]
         ]
@@ -901,6 +909,26 @@
         "x": 940,
         "y": 20,
         "wires": []
+    },
+    {
+        "id": "2db357398d41178c",
+        "type": "function",
+        "z": "2bc73d300e2bc595",
+        "name": "Aggregate",
+        "func": "if(msg.clear) {\n    flow.messageBuffer = \"\";\n} else if(typeof msg.payload === 'string') {\n    flow.messageBuffer += msg.payload;\n}\n\nmsg.payload === flow.messageBuffer;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "// Code added here will be run once\n// whenever the node is started.\nflow.messageBuffer = \"\";",
+        "finalize": "",
+        "libs": [],
+        "x": 790,
+        "y": 360,
+        "wires": [
+            [
+                "dcb176c77603e90e"
+            ]
+        ]
     },
     {
         "id": "bbb707e6d14665cb",
