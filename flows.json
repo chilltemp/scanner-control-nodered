@@ -654,7 +654,7 @@
         "topicType": "msg",
         "style": "",
         "className": "",
-        "layout": "row-left-swapped",
+        "layout": "row-spread-swapped",
         "clickableArea": "label",
         "onvalue": "true",
         "onvalueType": "bool",
