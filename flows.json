@@ -575,14 +575,14 @@
         "y": 60,
         "wires": [
             [
-                "dcb176c77603e90e"
+                "a6f266cf5a93ae69"
             ],
             [
-                "dcb176c77603e90e"
+                "a6f266cf5a93ae69"
             ],
             [
                 "514d76cf3ae89be9",
-                "081641ec80046ca1"
+                "157f04dd344bfb15"
             ]
         ]
     },
@@ -604,8 +604,8 @@
         "resendOnRefresh": true,
         "templateScope": "local",
         "className": "",
-        "x": 800,
-        "y": 40,
+        "x": 780,
+        "y": 240,
         "wires": [
             []
         ]
@@ -628,8 +628,8 @@
         "raw": false,
         "className": "",
         "name": "",
-        "x": 770,
-        "y": 120,
+        "x": 830,
+        "y": 160,
         "wires": [
             []
         ]
@@ -739,14 +739,14 @@
         "width": 0,
         "height": 0,
         "head": "",
-        "format": "<template>\n    <pre style=\"white-space: pre-wrap;\">\n{{msg.payload}}\n    </pre>\n</template>\n",
+        "format": "<pre style=\"white-space: pre-wrap;\">{{msg.payload}}</pre>\n\n",
         "storeOutMessages": true,
         "passthru": true,
         "resendOnRefresh": true,
         "templateScope": "local",
         "className": "",
         "x": 800,
-        "y": 220,
+        "y": 280,
         "wires": [
             []
         ]
@@ -776,6 +776,47 @@
             [
                 "92d0d5d5230e23fc",
                 "dcb176c77603e90e"
+            ]
+        ]
+    },
+    {
+        "id": "a6f266cf5a93ae69",
+        "type": "join",
+        "z": "2bc73d300e2bc595",
+        "name": "",
+        "mode": "auto",
+        "build": "object",
+        "property": "payload",
+        "propertyType": "msg",
+        "key": "topic",
+        "joiner": "\\n",
+        "joinerType": "str",
+        "useparts": false,
+        "accumulate": "false",
+        "timeout": "",
+        "count": "",
+        "reduceRight": false,
+        "x": 790,
+        "y": 40,
+        "wires": [
+            [
+                "dcb176c77603e90e"
+            ]
+        ]
+    },
+    {
+        "id": "157f04dd344bfb15",
+        "type": "json",
+        "z": "2bc73d300e2bc595",
+        "name": "",
+        "property": "payload",
+        "action": "",
+        "pretty": false,
+        "x": 650,
+        "y": 160,
+        "wires": [
+            [
+                "081641ec80046ca1"
             ]
         ]
     }
