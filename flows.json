@@ -172,6 +172,20 @@
         "groupType": "default"
     },
     {
+        "id": "9a1ea5cdea7acd99",
+        "type": "ui-group",
+        "name": "Logging",
+        "page": "ac571accfdc8874c",
+        "width": "12",
+        "height": 1,
+        "order": 2,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
         "id": "56c15d5d46564d81",
         "type": "ui-button-group",
         "z": "4656208e10c3fbf9",
@@ -635,11 +649,11 @@
         "id": "dcb176c77603e90e",
         "type": "ui-template",
         "z": "2bc73d300e2bc595",
-        "group": "a7febb7f0b4a40fd",
+        "group": "9a1ea5cdea7acd99",
         "page": "",
         "ui": "",
         "name": "Full log",
-        "order": 3,
+        "order": 2,
         "width": 0,
         "height": 0,
         "head": "",
@@ -752,11 +766,11 @@
         "id": "92d0d5d5230e23fc",
         "type": "ui-template",
         "z": "2bc73d300e2bc595",
-        "group": "a7febb7f0b4a40fd",
+        "group": "9a1ea5cdea7acd99",
         "page": "",
         "ui": "",
         "name": "show command",
-        "order": 2,
+        "order": 1,
         "width": 0,
         "height": 0,
         "head": "",
@@ -823,8 +837,7 @@
         "y": 260,
         "wires": [
             [
-                "dcb176c77603e90e",
-                "9ca4d535f6c245d5"
+                "dcb176c77603e90e"
             ]
         ]
     },
@@ -869,44 +882,45 @@
         ]
     },
     {
-        "id": "9ca4d535f6c245d5",
-        "type": "debug",
-        "z": "2bc73d300e2bc595",
-        "name": "debug 1",
-        "active": true,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "payload",
-        "targetType": "msg",
-        "statusVal": "",
-        "statusType": "auto",
-        "x": 920,
-        "y": 400,
-        "wires": []
-    },
-    {
         "id": "dbcc45d2c875a6dc",
         "type": "ui-template",
         "z": "2bc73d300e2bc595",
         "group": "a7febb7f0b4a40fd",
         "page": "",
         "ui": "",
-        "name": "",
+        "name": "Images",
         "order": 1,
         "width": 0,
         "height": 0,
         "head": "",
-        "format": "<template>\n    <!-- <img class=\"page-image\" src=\"/static/scan-0001.pdf\" /> -->\n<embed src=\"/static/scan-0001.pdf#toolbar=0&navpanes=0&scrollbar=0\" type=\"application/pdf\" width=\"300px\" height=\"400px\" />\n</template>\n\n<style>\n    .page-image {\n        max-width: 300px;\n    }\n</style>",
+        "format": "<template>\n<pre style=\"white-space: pre-wrap; border-bottom: 1px solid gray;\">{{msg.payload}}</pre>\n\n    <!-- <img class=\"page-image\" src=\"/static/scan-0001.pdf\" /> -->\n<embed src=\"/static/scan-0001.pdf#toolbar=0&navpanes=0&scrollbar=0\" type=\"application/pdf\" width=\"300px\" height=\"400px\" />\n</template>\n\n<style>\n    .page-image {\n        max-width: 300px;\n    }\n</style>",
         "storeOutMessages": true,
         "passthru": true,
         "resendOnRefresh": true,
         "templateScope": "local",
         "className": "",
-        "x": 620,
-        "y": 540,
+        "x": 760,
+        "y": 520,
         "wires": [
             []
+        ]
+    },
+    {
+        "id": "eb4c1042c2aa18b7",
+        "type": "http in",
+        "z": "2bc73d300e2bc595",
+        "name": "Scanned image",
+        "url": "/scanned",
+        "method": "post",
+        "upload": false,
+        "skipBodyParsing": false,
+        "swaggerDoc": "",
+        "x": 140,
+        "y": 540,
+        "wires": [
+            [
+                "dbcc45d2c875a6dc"
+            ]
         ]
     },
     {
