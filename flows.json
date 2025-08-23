@@ -611,7 +611,7 @@
         "fieldType": "msg",
         "format": "handlebars",
         "syntax": "mustache",
-        "template": "/home/pi/sane-scan-pdf/scan \n{{#duplex}}-d{{/duplex}} -r {{payload.dpi}} -v -m {{mode}} --skip-empty-pages -o /home/pi/scans/scan-$now.pdf\n{{#skipBlank}}--skip-empty-pages --white-threshold {{whiteThreshold}} {{/skipBlank}}",
+        "template": "/home/pi/sane-scan-pdf/scan \n{{#payload.duplex}}-d{{/payload.duplex}} -r {{payload.dpi}} -v -m {{payload.mode}} --skip-empty-pages -o /home/pi/scans/scan-$now.pdf\n{{#payload.skipBlank}}--skip-empty-pages --white-threshold {{payload.whiteThreshold}} {{/payload.skipBlank}}",
         "output": "str",
         "x": 300,
         "y": 600,
