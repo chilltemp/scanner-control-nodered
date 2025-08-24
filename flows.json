@@ -940,7 +940,7 @@
         "templateScope": "local",
         "className": "",
         "x": 960,
-        "y": 600,
+        "y": 640,
         "wires": [
             []
         ]
@@ -956,7 +956,7 @@
         "skipBodyParsing": false,
         "swaggerDoc": "",
         "x": 120,
-        "y": 600,
+        "y": 640,
         "wires": [
             [
                 "679bdae193a09e84",
@@ -988,7 +988,7 @@
         "finalize": "",
         "libs": [],
         "x": 790,
-        "y": 600,
+        "y": 640,
         "wires": [
             [
                 "dbcc45d2c875a6dc"
@@ -1032,21 +1032,21 @@
         "name": "Output on Scan tab",
         "info": "",
         "x": 790,
-        "y": 560,
+        "y": 600,
         "wires": []
     },
     {
         "id": "4d2b2b2ef29e9242",
         "type": "change",
         "z": "2bc73d300e2bc595",
-        "name": "UI: hide scanning",
+        "name": "UI: idle",
         "rules": [
             {
                 "t": "set",
-                "p": "scanning",
+                "p": "payload",
                 "pt": "msg",
-                "to": "false",
-                "tot": "bool"
+                "to": "idle",
+                "tot": "str"
             },
             {
                 "t": "set",
@@ -1061,7 +1061,7 @@
         "from": "",
         "to": "",
         "reg": false,
-        "x": 790,
+        "x": 760,
         "y": 500,
         "wires": [
             [
@@ -1073,14 +1073,14 @@
         "id": "967b7db3a6dfa128",
         "type": "change",
         "z": "2bc73d300e2bc595",
-        "name": "UI: show scanning",
+        "name": "UI: scanning",
         "rules": [
             {
                 "t": "set",
-                "p": "scanning",
+                "p": "payload",
                 "pt": "msg",
-                "to": "true",
-                "tot": "bool"
+                "to": "Scanning...",
+                "tot": "str"
             },
             {
                 "t": "set",
@@ -1095,7 +1095,7 @@
         "from": "",
         "to": "",
         "reg": false,
-        "x": 790,
+        "x": 770,
         "y": 460,
         "wires": [
             [
@@ -1140,14 +1140,14 @@
         "width": 0,
         "height": 0,
         "head": "",
-        "format": "<template>\n<!-- <h1 :class=\"!!msg.scanning ? '' : 'hide'\">Scanning...</h1> -->\n<h1>Scanning...</h1>\n</template>\n",
+        "format": "<template>\n<h1>{{msg.payload}}</h1>\n</template>\n",
         "storeOutMessages": true,
         "passthru": true,
         "resendOnRefresh": true,
         "templateScope": "local",
         "className": "",
         "x": 950,
-        "y": 480,
+        "y": 500,
         "wires": [
             []
         ]
@@ -1184,6 +1184,70 @@
         "info": "",
         "x": 790,
         "y": 420,
+        "wires": []
+    },
+    {
+        "id": "f600b0e5c0ea17d5",
+        "type": "change",
+        "z": "2bc73d300e2bc595",
+        "name": "UI: http message",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload.status",
+                "tot": "msg"
+            },
+            {
+                "t": "set",
+                "p": "class",
+                "pt": "msg",
+                "to": "show",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 790,
+        "y": 540,
+        "wires": [
+            [
+                "c68c8ec1825a213e"
+            ]
+        ]
+    },
+    {
+        "id": "4bd9f55cb4b786a1",
+        "type": "http in",
+        "z": "2bc73d300e2bc595",
+        "name": "Scan status",
+        "url": "/scan-status",
+        "method": "post",
+        "upload": false,
+        "skipBodyParsing": false,
+        "swaggerDoc": "",
+        "x": 110,
+        "y": 540,
+        "wires": [
+            [
+                "f600b0e5c0ea17d5",
+                "e87cd4fa7a942b83"
+            ]
+        ]
+    },
+    {
+        "id": "e87cd4fa7a942b83",
+        "type": "http response",
+        "z": "2bc73d300e2bc595",
+        "name": "HTTP 200",
+        "statusCode": "200",
+        "headers": {},
+        "x": 360,
+        "y": 520,
         "wires": []
     },
     {
