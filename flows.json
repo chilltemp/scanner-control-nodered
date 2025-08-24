@@ -1261,7 +1261,7 @@
         "fieldType": "msg",
         "format": "handlebars",
         "syntax": "mustache",
-        "template": "HTTP BODY: {{JSON.stringify(payload)}}",
+        "template": "HTTP BODY: {{JSON.stringify(payload)}}\n",
         "output": "str",
         "x": 380,
         "y": 580,
