@@ -961,7 +961,7 @@
             [
                 "679bdae193a09e84",
                 "64b1af775fe9952f",
-                "4edd37ba73055313"
+                "037f2a3d5a136490"
             ]
         ]
     },
@@ -1237,7 +1237,7 @@
             [
                 "f600b0e5c0ea17d5",
                 "e87cd4fa7a942b83",
-                "4edd37ba73055313"
+                "037f2a3d5a136490"
             ]
         ]
     },
@@ -1253,16 +1253,17 @@
         "wires": []
     },
     {
-        "id": "4edd37ba73055313",
-        "type": "template",
+        "id": "037f2a3d5a136490",
+        "type": "function",
         "z": "2bc73d300e2bc595",
         "name": "Log http body",
-        "field": "payload",
-        "fieldType": "msg",
-        "format": "handlebars",
-        "syntax": "mustache",
-        "template": "HTTP BODY: {{payload}}\n",
-        "output": "str",
+        "func": "msg.payload = `HTTP BODY: ${JSON.stringify(msg.payload)}`;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
         "x": 380,
         "y": 580,
         "wires": [
