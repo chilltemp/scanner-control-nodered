@@ -1170,8 +1170,8 @@
         "resendOnRefresh": true,
         "templateScope": "site:style",
         "className": "",
-        "x": 570,
-        "y": 680,
+        "x": 550,
+        "y": 700,
         "wires": [
             []
         ]
@@ -1203,8 +1203,8 @@
                 "t": "set",
                 "p": "class",
                 "pt": "msg",
-                "to": "show",
-                "tot": "str"
+                "to": "msg.payload ? 'show' : 'hide'",
+                "tot": "jsonata"
             }
         ],
         "action": "",
