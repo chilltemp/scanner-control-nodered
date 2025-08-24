@@ -1164,7 +1164,7 @@
         "width": 0,
         "height": 0,
         "head": "",
-        "format": ".hide {\n    display: none;\n}",
+        "format": ".hideX {\n    display: none;\n}",
         "storeOutMessages": true,
         "passthru": true,
         "resendOnRefresh": true,
