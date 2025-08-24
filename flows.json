@@ -960,7 +960,8 @@
         "wires": [
             [
                 "679bdae193a09e84",
-                "64b1af775fe9952f"
+                "64b1af775fe9952f",
+                "7805cf2bb107a7f0"
             ]
         ]
     },
@@ -972,7 +973,7 @@
         "statusCode": "200",
         "headers": {},
         "x": 360,
-        "y": 620,
+        "y": 660,
         "wires": []
     },
     {
@@ -1235,7 +1236,8 @@
         "wires": [
             [
                 "f600b0e5c0ea17d5",
-                "e87cd4fa7a942b83"
+                "e87cd4fa7a942b83",
+                "7805cf2bb107a7f0"
             ]
         ]
     },
@@ -1249,6 +1251,22 @@
         "x": 360,
         "y": 520,
         "wires": []
+    },
+    {
+        "id": "7805cf2bb107a7f0",
+        "type": "json",
+        "z": "2bc73d300e2bc595",
+        "name": "Log body",
+        "property": "payload",
+        "action": "str",
+        "pretty": false,
+        "x": 360,
+        "y": 580,
+        "wires": [
+            [
+                "2db357398d41178c"
+            ]
+        ]
     },
     {
         "id": "bbb707e6d14665cb",
