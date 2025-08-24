@@ -1045,7 +1045,7 @@
                 "t": "set",
                 "p": "payload",
                 "pt": "msg",
-                "to": "idle",
+                "to": "",
                 "tot": "str"
             },
             {
